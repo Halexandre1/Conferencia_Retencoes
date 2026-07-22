@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retenções ISS - Visão Única</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f1f5f9; }
+        /* Estilo para barra de rolagem dos cards não ficar feia */
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <header class="bg-slate-900 border-b border-slate-800 shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 py-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-blue-500 p-2 rounded-lg text-white shadow-sm">
+                    <i data-lucide="layout-dashboard" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-white leading-tight">Goiânia RetenServ <span class="text-blue-400 text-sm font-normal ml-2">Visão Única</span></h1>
+                    <p class="text-xs text-slate-400">Consulta Rápida de Tributos</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <label for="uploadCSV" class="cursor-pointer text-sm font-medium text-white bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded-lg border border-slate-600 transition-colors flex items-center gap-2">
+                    <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Atualizar Base (CSV)</span>
+                </label>
+                <input type="file" id="uploadCSV" accept=".csv" class="hidden" onchange="processarCSV(event)">
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-7xl mx-auto w-full px-4 py-6 sm:px-6 lg:px-8">
+        
+        <!-- Painel de Busca -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 mb-6" id="searchPanel">
+            <div class="max-w-3xl mx-auto">
+                <label class="block text-sm font-bold text-slate-700 mb-3 text-center">Digite o Código ou Descrição do Serviço</label>
+                <div class="relative shadow-sm rounded-xl">
+                    <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                        <i data-lucide="search" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <input type="text" id="searchInput" placeholder="Ex: 3.05 ou Limpeza..." 
+                           class="block w-full pl-12 pr-4 py-4 border-2 border-slate-200 rounded-xl focus:ring-0 focus:border-blue-500 text-lg transition-colors">
+                </div>
+            </div>
+
+            <!-- Tabela de Resultados -->
+            <div class="mt-8 overflow-x-auto border border-slate-200 rounded-xl">
+                <table class="min-w-full divide-y divide-slate-200">
+                    <thead class="bg-slate-50">
+                        <tr>
+                            <th scope="col" class="px-6 py-4 text-left text-xs font-bold text-slate-500 uppercase tracking-wider w-24">Código</th>
+                            <th scope="col" class="px-6 py-4 text-left text-xs font-bold text-slate-500 uppercase tracking-wider">Serviço (LC 116/03)</th>
+                            <th scope="col" class="px-6 py-4 text-right text-xs font-bold text-slate-500 uppercase tracking-wider w-32">Ação</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-slate-200" id="resultsTableBody">
+                        <!-- Resultados injetados via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Painel de Detalhes (Visão Única) -->
+        <div id="detailPanel" class="hidden">
+            
+            <div class="flex items-center justify-between mb-4">
+                <button onclick="voltarParaBusca()" class="flex items-center text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors bg-white px-4 py-2 rounded-lg shadow-sm border border-slate-200">
+                    <i data-lucide="arrow-left" class="w-4 h-4 mr-2"></i> Voltar para busca
+                </button>
+                <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider bg-white px-3 py-1.5 rounded-md shadow-sm border border-slate-200">
+                    Município Foco: Goiânia - GO
+                </div>
+            </div>
+
+            <!-- Cabeçalho do Serviço -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 mb-6 border-l-4 border-l-blue-500">
+                <p class="text-xs text-slate-500 font-bold uppercase mb-1" id="detailGroup">...</p>
+                <h2 class="text-xl font-bold text-slate-800" id="detailService">...</h2>
+            </div>
+
+            <!-- Grid de Cards de Tributos -->
+            <div class="grid grid-cols-1 xl:grid-cols-2 gap-6" id="cardsContainer">
+                <!-- Cards injetados via JS -->
+            </div>
+
+        </div>
+
+    </main>
+
+    <script>
+        // Mesma Base de Dados para Fallback
+        const baseDeDados = [
+            {
+                codigo: "3.05",
+                grupo: "3. Serviços prestados mediante locação, cessão de direito de uso e congêneres",
+                descricao: "Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário",
+                impostos: {
+                    irrf: {
+                        inaplicavel: true,
+                        condicoes: "<b>INAPLICABILIDADE DA RETENÇÃO</b> - Os serviços prestados mediante locação, cessão de direito de uso e congêneres não se sujeitam à retenção na fonte de imposto de renda, por não se enquadrarem nas hipóteses previstas no artigo 714 do RIR/2018."
+                    },
+                    csll: {
+                        inaplicavel: true,
+                        condicoes: "<b>INAPLICABILIDADE DA RETENÇÃO</b> - Os serviços prestados mediante locação, cessão de direito de uso e congêneres não se sujeitam à retenção na fonte das contribuições sociais (IN SRF nº 459/2004, artigo 1º)."
+                    },
+                    inss: {
+                        inaplicavel: false,
+                        regras: [{ aliquota: "11,00%", codigo: "1162-01", vencimento: "Dia 20" }],
+                        condicoes: "<p class='mb-2'><b>Nota:</b> A retenção de INSS decorre da efetiva descrição do serviço prestado na nota fiscal, cabendo verificar seu enquadramento nos artigos 111 e 112 da IN RFB nº 2.110/2022.</p><p><b>REGRA GERAL</b> - Para este serviço, <b>em regra, não há retenção previdenciária</b>. Porém, <b>haverá retenção de 11% ao INSS se o serviço for contratado mediante cessão de mão-de-obra</b> e houver montagem...</p>"
+                    },
+                    iss: {
+                        inaplicavel: false,
+                        regras: [{ aliquota: "5,00%", codigo: "ISSQN Retido", vencimento: "Verificar Calendário Municipal" }],
+                        condicoes: "<p class='mb-2'><b>HIPÓTESE DE RETENÇÃO DO ISS PELO TOMADOR</b> - São obrigados a proceder à retenção na fonte e recolher o ISSQN retido ao <b>Município de Goiânia</b>, os seguintes tomadores (art. 242, Decreto 3.794/2022):</p><ul class='list-disc pl-5 mt-1'><li>Administradoras de shopping centers;</li><li>Bancos, instituições financeiras;</li><li>Concessionárias de veículos automotores;</li><li>Condomínios residenciais e comerciais;</li></ul>"
+                    }
+                }
+            }
+        ];
+
+        let servicoSelecionado = null;
+
+        const searchInput = document.getElementById('searchInput');
+        const resultsTableBody = document.getElementById('resultsTableBody');
+        const searchPanel = document.getElementById('searchPanel');
+        const detailPanel = document.getElementById('detailPanel');
+        const cardsContainer = document.getElementById('cardsContainer');
+
+        function renderizarLista(termo = '') {
+            resultsTableBody.innerHTML = '';
+            const termoNormalizado = termo.toLowerCase().trim();
+            const termoNumerico = termoNormalizado.replace(/[^0-9]/g, '').replace(/^0+/, '');
+
+            const filtrados = baseDeDados.filter(s => {
+                const matchDescricao = s.descricao.toLowerCase().includes(termoNormalizado);
+                const matchCodigoExato = s.codigo.toLowerCase().includes(termoNormalizado);
+                let matchCodigoInteligente = false;
+                if (termoNumerico) {
+                    const codigoNumerico = s.codigo.replace(/[^0-9]/g, '').replace(/^0+/, '');
+                    matchCodigoInteligente = codigoNumerico.includes(termoNumerico);
+                }
+                return matchDescricao || matchCodigoExato || matchCodigoInteligente;
+            });
+
+            if (filtrados.length === 0) {
+                resultsTableBody.innerHTML = `<tr><td colspan="3" class="px-6 py-8 text-center text-slate-500">Nenhum serviço encontrado.</td></tr>`;
+                return;
+            }
+
+            filtrados.forEach(servico => {
+                const tr = document.createElement('tr');
+                tr.className = "hover:bg-slate-50 transition-colors";
+                tr.innerHTML = `
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-black text-slate-800">${servico.codigo}</td>
+                    <td class="px-6 py-4 text-sm text-slate-700">${servico.descricao}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-right">
+                        <button onclick="abrirServico('${servico.codigo}')" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-bold shadow-sm transition-colors flex items-center justify-end w-full sm:w-auto ml-auto gap-2">
+                            <span>Ver Painel</span> <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </button>
+                    </td>
+                `;
+                resultsTableBody.appendChild(tr);
+            });
+            lucide.createIcons();
+        }
+
+        function abrirServico(codigo) {
+            servicoSelecionado = baseDeDados.find(s => s.codigo === codigo);
+            if (!servicoSelecionado) return;
+
+            document.getElementById('detailGroup').textContent = servicoSelecionado.grupo;
+            document.getElementById('detailService').textContent = `${servicoSelecionado.codigo} - ${servicoSelecionado.descricao}`;
+
+            searchPanel.classList.add('hidden');
+            detailPanel.classList.remove('hidden');
+
+            renderizarDashboard();
+        }
+
+        function voltarParaBusca() {
+            detailPanel.classList.add('hidden');
+            searchPanel.classList.remove('hidden');
+            servicoSelecionado = null;
+        }
+
+        // Função principal que gera o Dashboard
+        function renderizarDashboard() {
+            cardsContainer.innerHTML = '';
+            const imp = servicoSelecionado.impostos;
+
+            // Configuração visual de cada Tributo
+            const cardsConfig = [
+                { id: 'iss', titulo: 'ISS (Goiânia)', dados: imp.iss, cor: 'blue', icone: 'map-pin' },
+                { id: 'irrf', titulo: 'IRRF', dados: imp.irrf, cor: 'emerald', icone: 'file-text' },
+                { id: 'inss', titulo: 'INSS', dados: imp.inss, cor: 'amber', icone: 'shield-check' },
+                { id: 'csll', titulo: 'Contribuições Sociais (CSLL/PIS/COFINS)', dados: imp.csll, cor: 'teal', icone: 'pie-chart' }
+            ];
+
+            cardsConfig.forEach(config => {
+                const cardHtml = criarCardTributo(config);
+                cardsContainer.innerHTML += cardHtml;
+            });
+            lucide.createIcons();
+        }
+
+        function criarCardTributo(config) {
+            const { titulo, dados, cor, icone } = config;
+            
+            // Classes de cor baseadas no Tailwind
+            const bgHeader = `bg-${cor}-50`;
+            const textHeader = `text-${cor}-800`;
+            const borderHeader = `border-${cor}-200`;
+            const iconColor = `text-${cor}-600`;
+
+            let conteudo = '';
+
+            if (dados.inaplicavel) {
+                // Layout para Imposto Inaplicável
+                conteudo = `
+                    <div class="flex items-start gap-3 bg-slate-50 border border-slate-200 rounded-lg p-4 flex-1 custom-scrollbar overflow-y-auto max-h-[500px]">
+                        <i data-lucide="x-circle" class="w-5 h-5 text-slate-400 mt-0.5 flex-shrink-0"></i>
+                        <div>
+                            <span class="block text-sm font-bold text-slate-700 mb-1">Retenção Inaplicável</span>
+                            <div class="text-xs text-slate-600 leading-relaxed">${dados.condicoes}</div>
+                        </div>
+                    </div>
+                `;
+            } else {
+                // Layout para Imposto com Regras (Tabela + Condições)
+                let linhasTabela = '';
+                if (dados.regras && dados.regras.length > 0) {
+                    linhasTabela = dados.regras.map(r => `
+                        <tr class="border-b border-slate-100 last:border-0">
+                            <td class="py-2 pr-2 text-sm font-black text-slate-800">${r.aliquota}</td>
+                            <td class="py-2 px-2 text-xs text-slate-600">${r.codigo}</td>
+                            <td class="py-2 pl-2 text-xs text-slate-600">${r.vencimento}</td>
+                        </tr>
+                    `).join('');
+
+                    conteudo += `
+                        <div class="mb-4 bg-white border border-slate-200 rounded-lg overflow-hidden">
+                            <table class="w-full text-left">
+                                <thead class="bg-slate-50 border-b border-slate-200">
+                                    <tr>
+                                        <th class="py-2 pl-3 text-xs font-bold text-slate-500">Alíquota</th>
+                                        <th class="py-2 px-2 text-xs font-bold text-slate-500">Cód. Receita</th>
+                                        <th class="py-2 pr-3 text-xs font-bold text-slate-500">Vencimento</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="px-3 block w-full table-row-group">
+                                    ${linhasTabela}
+                                </tbody>
+                            </table>
+                        </div>
+                    `;
+                }
+
+                if (dados.condicoes) {
+                    conteudo += `
+                        <div class="text-xs text-slate-700 leading-relaxed custom-scrollbar overflow-y-auto flex-1 max-h-[500px] pr-2 mt-2">
+                            <div class="font-bold text-slate-800 mb-1 uppercase tracking-wide text-[10px]">Condições Gerais:</div>
+                            ${dados.condicoes}
+                        </div>
+                    `;
+                }
+            }
+
+            // Estrutura final do Card
+            return `
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 flex flex-col h-full overflow-hidden">
+                    <div class="${bgHeader} border-b ${borderHeader} px-4 py-3 flex items-center gap-2">
+                        <i data-lucide="${icone}" class="w-5 h-5 ${iconColor}"></i>
+                        <h3 class="font-bold ${textHeader}">${titulo}</h3>
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col">
+                        ${conteudo}
+                    </div>
+                </div>
+            `;
+        }
+
+        // ==============================================================
+        // MOTOR DE LEITURA DO CSV (EXATAMENTE IGUAL À OUTRA VERSÃO)
+        // ==============================================================
+        
+        function processarCSV(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const text = e.target.result;
+                converterCSVparaBase(text, true);
+            };
+            reader.readAsText(file, 'UTF-8');
+        }
+
+        function converterCSVparaBase(csv, mostrarAlerta = false) {
+            const novaBase = [];
+            let colunas = [];
+            let valorAtual = "";
+            let entreAspas = false;
+
+            // Novo motor que entende Alt+Enter (Múltiplas linhas) nas células do Excel
+            for (let i = 0; i < csv.length; i++) {
+                let char = csv[i];
+                let nextChar = csv[i+1];
+
+                if (char === '"' && nextChar === '"') {
+                    valorAtual += '"';
+                    i++; 
+                } else if (char === '"') {
+                    entreAspas = !entreAspas;
+                } else if (char === ';' && !entreAspas) {
+                    colunas.push(valorAtual);
+                    valorAtual = "";
+                } else if ((char === '\n' || char === '\r') && !entreAspas) {
+                    if (char === '\r' && nextChar === '\n') i++; 
+                    colunas.push(valorAtual);
+                    
+                    if (colunas.length > 5 && colunas[0].trim() !== "" && colunas[0].trim() !== "Codigo") {
+                        processarLinhaCSV(colunas, novaBase);
+                    }
+                    colunas = [];
+                    valorAtual = "";
+                } else {
+                    valorAtual += char;
+                }
+            }
+            
+            // Adiciona a última linha caso o arquivo não termine com Enter
+            if (valorAtual !== "" || colunas.length > 0) {
+                colunas.push(valorAtual);
+                if (colunas.length > 5 && colunas[0].trim() !== "" && colunas[0].trim() !== "Codigo") {
+                    processarLinhaCSV(colunas, novaBase);
+                }
+            }
+            
+            if(novaBase.length > 0) {
+                baseDeDados.length = 0; 
+                novaBase.forEach(item => baseDeDados.push(item));
+                renderizarLista();
+                if (mostrarAlerta) alert('Sucesso! Base de dados atualizada.');
+            }
+            document.getElementById('uploadCSV').value = '';
+        }
+
+        function processarLinhaCSV(col, novaBase) {
+            try {
+                const s = {
+                    codigo: col[0] ? col[0].trim() : "",
+                    grupo: col[1] ? col[1].trim() : "",
+                    descricao: col[2] ? col[2].trim() : "",
+                    impostos: {
+                        iss: montarImposto(col[3], col[4], col[5], col[6], col[7]),
+                        irrf: montarImposto(col[8], col[9], col[10], col[11], col[12]),
+                        csll: montarImposto(col[13], col[14], col[15], col[16], col[17]),
+                        inss: montarImposto(col[18], col[19], col[20], col[21], col[22])
+                    }
+                };
+                novaBase.push(s);
+            } catch(e) {
+                console.error("Erro ao ler linha", e);
+            }
+        }
+
+        function montarImposto(inaplicavelStr, aliquota, codigo, vencimento, condicoes) {
+            const inaplicavel = (inaplicavelStr && inaplicavelStr.trim().toUpperCase() === 'SIM');
+            
+            // Substitui automaticamente o Alt+Enter do Excel por quebras de linha (<br>) na tela
+            let condicoesFormatadas = condicoes ? condicoes.trim() : "";
+            condicoesFormatadas = condicoesFormatadas.replace(/\n/g, '<br><br>');
+            
+            return {
+                inaplicavel: inaplicavel,
+                regras: inaplicavel ? [] : [{
+                    aliquota: aliquota ? aliquota.trim() : "",
+                    codigo: codigo ? codigo.trim() : "",
+                    vencimento: vencimento ? vencimento.trim() : ""
+                }],
+                condicoes: condicoesFormatadas 
+            };
+        }
+
+        async function carregarCSVAutomatico() {
+            if (window.location.protocol === 'blob:' || window.location.protocol === 'data:' || window.location.protocol === 'file:') {
+                renderizarLista();
+                return;
+            }
+            try {
+                const response = await fetch('dados.csv');
+                if (response.ok) {
+                    const csvText = await response.text();
+                    converterCSVparaBase(csvText, false);
+                } else {
+                    renderizarLista();
+                }
+            } catch (error) {
+                renderizarLista();
+            }
+        }
+
+        searchInput.addEventListener('input', (e) => {
+            renderizarLista(e.target.value);
+        });
+
+        window.onload = () => {
+            carregarCSVAutomatico();
+        };
+    </script>
+</body>
+</html>
