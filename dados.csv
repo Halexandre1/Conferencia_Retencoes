@@ -1,0 +1,434 @@
+﻿Codigo;Grupo;Descricao;ISS_Inaplicavel;ISS_Aliquota;ISS_Cod_Receita;ISS_Vencimento;ISS_Condicoes;IRRF_Inaplicavel;IRRF_Aliquota;IRRF_Cod_Receita;IRRF_Vencimento;IRRF_Condicoes;CSLL_Inaplicavel;CSLL_Aliquota;CSLL_Cod_Receita;CSLL_Vencimento;CSLL_Condicoes;INSS_Inaplicavel;INSS_Aliquota;INSS_Cod_Receita;INSS_Vencimento;INSS_Condicoes
+1.01;1.Serviços de informática e congêneres;Análise e desenvolvimento de sistemas;NAO;5,00%;ISSQN Retido;Verificar Calendário Fiscal do Município de Goiânia;"HIPÓTESE DE RETENÇÃO DO ISS PELO TOMADOR <br><br> São obrigados a proceder à retenção na fonte e recolher o ISSQN retido, ao Município de Goiânia, os seguintes tomadores, de acordo com o artigo 242, § 1º, inciso II, do Decreto nº 3.794/2022: <br><br> - administradoras de shopping centers; <br> - bancos, instituições financeiras, etc;";SIM;1,50%;1708;20;INAPLICABILIDADE DA RETENÇÃO - Os serviços prestados mediante locação, cessão de direito de uso e congêneres não se sujeitam à retenção na fonte de imposto de renda, por não se enquadrarem nas hipóteses previstas no artigo 714 do RIR/2018.;NÃO;4,65;5952;20;"REGRA GERAL - Em regra geral, estão sujeitos à retenção os serviços profissionais de informática e congêneres referente a análise e desenvolvimento de sistemas, listados no artigo 714 do RIR/2018, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 459/2004, artigo 1°, § 2°).
+
+HIPÓTESE DE RETENÇÃO - A retenção ocorre no valor pago por uma pessoa jurídica a outra pessoa jurídica, ambas de direito privado, inclusive feito por associações, entidades sindicais, federações, confederações, centrais sindicais e serviços sociais autônomos, sociedades simples, cooperativas, fundações privadas e condomínios (IN SRF n° 459/2004, artigo 1°, § 1°).
+
+CONSULTAS RELACIONADAS - De acordo com as SC Cosit n° 407/2017 (CSLL e PIS/Cofins) e 243/2017 (CSLL e PIS/Cofins), as operações relativas ao desenvolvimento de software desenvolvido e licenciado sob encomenda (exclusivo) estão sujeitas à incidência da retenção das contribuições sociais (CSLL, PIS e Cofins). Entretanto. não se submete a essa retenção o software desenvolvido e licenciado de forma geral, não exclusiva (software de prateleira), utilizável em diversos tipos de segmento de mercado, bem como aquele da espécie customizável.
+
+Em relação aos serviços de manutenção e suporte técnico estão sujeitos à retenção, caso os referidos serviços estejam englobados na atividade de desenvolvimento de softwares sob encomenda para uso exclusivo, ou de melhorias ou novas funcionalidades para essas espécies, caso contrário, não estão a essa retenção os serviços de manutenção e suporte técnico vinculados a softwares de uso geral.
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+CSLL - PRESTADOR - ISENÇÃO - Há previsão de isenção da CSLL em relação aos serviços prestados por instituições de caráter filantrópico, recreativo, cultural e científico e as associações civis que prestem os serviços para os quais houverem sido instituídas e os coloquem à disposição do grupo de pessoas a que se destinam, sem fins lucrativos, de acordo com o artigo 13 da IN RFB n° 1.700/2017.
+
+PIS/Cofins - PRESTADOR - ISENÇÃO - Há previsão de isenção do PIS e da Cofins, em relação à receita, nos serviços prestados por templos de qualquer culto, partidos políticos, instituições de educação e de assistência social, instituições de caráter filantrópico, recreativo, cultural, científico e associações, sindicatos, federações e confederações, serviços sociais autônomos, conselhos de fiscalização de profissões regulamentadas, fundações de direito privado, condomínios de proprietários de imóveis residenciais ou comerciais, pela Organização das Cooperativas Brasileiras (OCB) e pelas Organizações Estaduais de Cooperativas (IN RFB n° 2.121/2022, artigos 8° e 23).
+
+Especificamente em relação à Cofins, somente caberá a isenção em relação às receitas derivadas de suas atividades próprias (IN RFB n° 2.121/2022, artigo 23, § 2°).
+
+RECOLHIMENTO INDIVIDUALIZADO - Em serviços amparados por isenção (ou serviços em que o prestador seja isento), não incidência ou alíquota zero, inclusive medida judicial, de uma ou mais das contribuições, o pagamento sofrerá a retenção das demais não beneficiadas, individualmente (IN SRF n° 459/2004, artigo 2°, § 2°).
+
+O recolhimento da contribuição social retida será efetuado em DARF, por meio dos seguintes códigos:
+
+- 5987 - CSLL;
+
+- 5979 - PIS;
+
+- 5960 - Cofins.
+
+VALOR MÍNIMO - É dispensada a retenção de igual ou inferior a R$ 10,00, exceto no DARF eletrônico emitido por meio do SIAFI (Lei n° 10.833/2003, artigo 31, § 3°).
+
+SIMPLES NACIONAL - É dispensada a retenção quando o serviço for prestado por pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 3°). Não é obrigatória a retenção quando o tomador do serviço for pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 1°, § 6°).
+
+COOPERATIVA - Não haverá retenção de CSLL nos atos cooperados de cooperativas (IN SRF n° 459/2004, artigo 5°).
+
+INFORMAÇÃO NO DOCUMENTO FISCAL - O valor da retenção deve ser informado no documento fiscal (IN SRF n° 459/2004, artigo 1°, § 10). O prestador do serviço deverá informar no documento fiscal os valores a serem retidos pela fonte pagadora, inclusive, as condições de isenção, não incidência, alíquota zero ou medida judicial, com o respectivo enquadramento legal para não sofrer a retenção de todos os tributos conforme a natureza do serviço (IN SRF n° 459/2004, artigo 2°, §§ 1° a 3°).";SIM;;;;"Nota ECONET: esta ferramenta apresenta noções gerais sobre o tema. Apesar da disponibilidade de consulta por código de serviço, a retenção de INSS decorre da efetiva descrição do serviço prestado na nota fiscal, fatura ou recibo, cabendo verificar seu enquadramento nos artigos 111 e 112 da IN RFB n° 2.110/2022 e, preventivamente, a análise do contrato de prestação de serviços, se houver.
+
+Para este serviço, não há retenção previdenciária, de acordo com o artigo 113 da IN RFB n° 2.110/2022.
+
+Conforme a Solução de Consulta COSIT n° 131/2015, não está sujeita à retenção previdenciária a prestação de serviços de desenvolvimento, aperfeiçoamento, integração e manutenção preventiva e corretiva de sistemas; implementação, configuração, instalação e customização de software; mudança de plataforma; catalogação federal e padronização de bens e serviços; migração de dados.
+
+A Solução de Consulta n° 018/2012 dispõe que a prestação de serviços de desenvolvimento, suporte, manutenção de sistemas e projetos de informática, bem como, cessão e licença de uso e exploração de sistemas não está sujeita à retenção previdenciária por ausência de previsão legal."
+1.02;1.Serviços de informática e congêneres;Programação;SIM;;;;INAPLICABILIDADE DA RETENÇÃO - Não é cabível a retenção do imposto pelo tomador.;NÃO;1,50%;1708;20;"HIPÓTESE DE RETENÇÃO - Deverá ser retido o imposto de renda na fonte sobre o valor pago ou creditado por pessoa jurídica à pessoa jurídica, civil ou mercantil, de serviço de natureza profissional de informática e congêneres, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 23/86, c/c o artigo 714 do RIR/2018).
+
+CONSULTAS RELACIONADAS - De acordo com as SC Cosit n° 407/2017 e 243/2017, as operações relativas ao desenvolvimento de software desenvolvido e licenciado sob encomenda (exclusivo) estão sujeitas à incidência do imposto de renda na fonte. Entretanto. não se submete a essa retenção o software desenvolvido e licenciado de forma geral, não exclusiva (software de prateleira), utilizável em diversos tipos de segmento de mercado, bem como aquele da espécie customizável.
+
+Em relação aos serviços de manutenção e suporte técnico estão sujeitos à retenção, caso os referidos serviços estejam englobados na atividade de desenvolvimento de softwares sob encomenda para uso exclusivo, ou de melhorias ou novas funcionalidades para essas espécies, caso contrário, não estão a essa retenção os serviços de manutenção e suporte técnico vinculados a softwares de uso geral.
+
+HIPÓTESE DE NÃO RETENÇÃO - Condomínios edilícios: não são considerados sociedades em comum, conforme dispõem o artigo 167 do RIR/2018 e artigo 44 da Lei n° 10.406/2002, e por não possuir condição de pessoa jurídica, estão desobrigados de efetuar retenção na fonte de imposto de renda, segundo a SC n° 10.008/2020, da 10ª Região Fiscal.
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+PRESTADOR IMUNE / ISENTO / SIMPLES NACIONAL - É dispensada a retenção quando o serviço é prestado por pessoa jurídica imune ou isenta ou por pessoa jurídica optante pelo Simples Nacional (IN RFB n° 765/2007, c/c os artigos 181 a 184 do RIR/2018).
+
+VALOR MÍNIMO - É dispensada a retenção quando o valor do imposto que seria retido for igual ou inferior a R$ 10,00 (Lei n° 9.430/96, artigo 67).
+
+IMPOSTO DEVIDO PELO PRESTADOR - O imposto retido será considerado antecipação do imposto devido pela prestadora do serviço (IN SRF n° 23/86, c/c o artigo 717 do RIR/2018).";NÃO;4,65;5952;20;"REGRA GERAL - Em regra geral, estão sujeitos à retenção os serviços profissionais de informática e congêneres referente a programação, listados no artigo 714 do RIR/2018, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 459/2004, artigo 1°, § 2°).
+
+HIPÓTESE DE RETENÇÃO - A retenção ocorre no valor pago por uma pessoa jurídica a outra pessoa jurídica, ambas de direito privado, inclusive feito por associações, entidades sindicais, federações, confederações, centrais sindicais e serviços sociais autônomos, sociedades simples, cooperativas, fundações privadas e condomínios (IN SRF n° 459/2004, artigo 1°, § 1°).
+
+CONSULTAS RELACIONADAS - De acordo com as SC Cosit n° 407/2017 (CSLL e PIS/Cofins) e 243/2017 (CSLL e PIS/Cofins), as operações relativas ao desenvolvimento de software desenvolvido e licenciado sob encomenda (exclusivo) estão sujeitas à incidência da retenção das contribuições sociais (CSLL, PIS e Cofins). Entretanto. não se submete a essa retenção o software desenvolvido e licenciado de forma geral, não exclusiva (software de prateleira), utilizável em diversos tipos de segmento de mercado, bem como aquele da espécie customizável.
+
+Em relação aos serviços de manutenção e suporte técnico estão sujeitos à retenção, caso os referidos serviços estejam englobados na atividade de desenvolvimento de softwares sob encomenda para uso exclusivo, ou de melhorias ou novas funcionalidades para essas espécies, caso contrário, não estão a essa retenção os serviços de manutenção e suporte técnico vinculados a softwares de uso geral.
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+CSLL - PRESTADOR - ISENÇÃO - Há previsão de isenção da CSLL em relação aos serviços prestados por instituições de caráter filantrópico, recreativo, cultural e científico e as associações civis que prestem os serviços para os quais houverem sido instituídas e os coloquem à disposição do grupo de pessoas a que se destinam, sem fins lucrativos, de acordo com o artigo 13 da IN RFB n° 1.700/2017.
+
+PIS/Cofins - PRESTADOR - ISENÇÃO - Há previsão de isenção do PIS e da Cofins, em relação à receita, nos serviços prestados por templos de qualquer culto, partidos políticos, instituições de educação e de assistência social, instituições de caráter filantrópico, recreativo, cultural, científico e associações, sindicatos, federações e confederações, serviços sociais autônomos, conselhos de fiscalização de profissões regulamentadas, fundações de direito privado, condomínios de proprietários de imóveis residenciais ou comerciais, pela Organização das Cooperativas Brasileiras (OCB) e pelas Organizações Estaduais de Cooperativas (IN RFB n° 2.121/2022, artigos 8° e 23).
+
+Especificamente em relação à Cofins, somente caberá a isenção em relação às receitas derivadas de suas atividades próprias (IN RFB n° 2.121/2022, artigo 23, § 2°).
+
+RECOLHIMENTO INDIVIDUALIZADO - Em serviços amparados por isenção (ou serviços em que o prestador seja isento), não incidência ou alíquota zero, inclusive medida judicial, de uma ou mais das contribuições, o pagamento sofrerá a retenção das demais não beneficiadas, individualmente (IN SRF n° 459/2004, artigo 2°, § 2°).
+
+O recolhimento da contribuição social retida será efetuado em DARF, por meio dos seguintes códigos:
+
+- 5987 - CSLL;
+
+- 5979 - PIS;
+
+- 5960 - Cofins.
+
+VALOR MÍNIMO - É dispensada a retenção de igual ou inferior a R$ 10,00, exceto no DARF eletrônico emitido por meio do SIAFI (Lei n° 10.833/2003, artigo 31, § 3°).
+
+SIMPLES NACIONAL - É dispensada a retenção quando o serviço for prestado por pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 3°). Não é obrigatória a retenção quando o tomador do serviço for pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 1°, § 6°).
+
+COOPERATIVA - Não haverá retenção de CSLL nos atos cooperados de cooperativas (IN SRF n° 459/2004, artigo 5°).
+
+INFORMAÇÃO NO DOCUMENTO FISCAL - O valor da retenção deve ser informado no documento fiscal (IN SRF n° 459/2004, artigo 1°, § 10). O prestador do serviço deverá informar no documento fiscal os valores a serem retidos pela fonte pagadora, inclusive, as condições de isenção, não incidência, alíquota zero ou medida judicial, com o respectivo enquadramento legal para não sofrer a retenção de todos os tributos conforme a natureza do serviço (IN SRF n° 459/2004, artigo 2°, §§ 1° a 3°).";SIM;;;;"ota ECONET: esta ferramenta apresenta noções gerais sobre o tema. Apesar da disponibilidade de consulta por código de serviço, a retenção de INSS decorre da efetiva descrição do serviço prestado na nota fiscal, fatura ou recibo, cabendo verificar seu enquadramento nos artigos 111 e 112 da IN RFB n° 2.110/2022 e, preventivamente, a análise do contrato de prestação de serviços, se houver.
+
+Para este serviço, não há retenção previdenciária, de acordo com o artigo 113 da IN RFB n° 2.110/2022.
+
+Conforme a Solução de Consulta CODAC n° 285/2014, a prestação serviços de elaboração de programas e licenciamento de sistemas de informática não está sujeita à retenção previdenciária."
+1.03;1.Serviços de informática e congêneres;Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres;SIM;;;;INAPLICABILIDADE DA RETENÇÃO - Não é cabível a retenção do imposto pelo tomador.;SIM;;;;"INAPLICABILIDADE DA RETENÇÃO - O serviço de processamento, armazenagem e hospedagem de dados e congêneres não se sujeita à retenção na fonte de imposto de renda, por não se enquadrarem nas hipóteses previstas nos artigos 714, 716, 718 e 723 do RIR/2018.
+
+CONSULTAS RELACIONADAS - A SC Cosit n° 77/2019 estabelece a dispensa de retenção do imposto de renda na fonte sobre os serviços de processamento de dados, dentro dos limites de seu conceito (entrada, compilação ou manipulação de dados com a respectiva manipulação de relatórios e críticas).
+
+A não retenção aplica-se, também, aos serviços de coleta, armazenamento, atualização e fornecimento de informações, conforme SC n° 84/2013, da 8ª Região Fiscal, bem como a contratação de programa de computador para armazenamento e exibição de vídeos na internet de acordo com a SC Cosit n° 29/2018.
+
+A hospedagem de sites na Internet, conforme SC Cosit n° 243/2017, não se sujeita a retenção.";SIM;;;;"INAPLICABILIDADE DA RETENÇÃO - Os serviços de processamento, armazenagem e hospedagem de dados e congêneres não se sujeitam à retenção na fonte das contribuições sociais (IN SRF n° 459/2004, artigo 1°).
+
+CONSULTAS RELACIONADAS - A SC Cosit n° 77/2019, assuntos: CSLL e PIS/Cofins) estabelece a dispensa de retenção das contribuições sociais na fonte sobre os serviços de processamento de dados, dentro dos limites de seu conceito (entrada, compilação ou manipulação de dados com a respectiva manipulação de relatórios e críticas).
+
+A não retenção aplica-se, também, aos serviços de coleta, armazenamento, atualização e fornecimento de informações, conforme SC n° 84/2013, assuntos: CSLL e PIS/Cofins, da 8ª Região Fiscal, bem como a contratação de programa de computador para armazenamento e exibição de vídeos na internet de acordo com a SC Cosit n° 29/2018, assuntos: CSLL e PIS/Cofins.
+
+A hospedagem de sites na Internet, conforme SC Cosit n° 243/2017, assuntos: CSLL e PIS/Cofins, não se sujeita a retenção.";NÃO;11%;1162-01;20;"REGRA GERAL - Neste caso, a retenção do INSS está prevista no artigo 111, inciso VI, da IN RFB n° 2.110/2022, desde que na descrição em nota fiscal, fatura ou recibo conste serviços de preparação de dados para processamento, executados com vistas a viabilizar ou a facilitar o processamento de informações, tais como o escaneamento manual ou a leitura ótica.
+
+Ainda, a contratação de serviços de processamento de dados no gerenciamento de ambiente AS/400 e operação de sistemas, quando executados mediante cessão de mão-de-obra, também encontra-se sujeita ao regime da retenção de 11%, previsto no artigo 31 da Lei n° 8.212/91 .
+
+A empresa contratante de serviços prestados mediante cessão de mão-de-obra ou empreitada, inclusive em regime de trabalho temporário, deverá reter 11% do valor bruto da nota fiscal, da fatura ou do recibo de prestação de serviços, e recolher à Previdência Social, identificado com a denominação social e o CNPJ da empresa contratada. O destaque do valor retido deverá produzir efeito como parcela dedutível no ato da quitação da nota fiscal, da fatura ou do recibo de prestação de serviços, sem alteração do valor bruto, de acordo com o artigo 110 da IN RFB n° 2.110/2022.
+
+CONSULTAS RELACIONADAS - Conforme Solução de Consulta n° 018/2010, a prestação de serviços de processamento de dados no gerenciamento de ambiente AS/400 e operação de sistemas, quando executados mediante cessão de mão-de-obra, está sujeita à retenção previdenciária.
+
+CONCEITO DE CESSÃO DE MÃO-DE-OBRA - Haverá retenção previdenciária de 11% de INSS se o serviço for contratado mediante cessão de mão-de-obra. Entende-se por cessão de mão-de-obra a colocação à disposição da empresa contratante, em suas dependências ou nas de terceiros, de trabalhadores que realizem serviços contínuos, relacionados ou não com sua atividade fim, quaisquer que sejam a natureza e a forma de contratação, inclusive por meio de trabalho temporário na forma da Lei n° 6.019/74, de acordo com o artigo 108 da IN RFB n° 2.110/2022.
+
+BASE DE CÁLCULO - Os valores de materiais ou de equipamentos, próprios ou de terceiros, exceto os equipamentos manuais, fornecidos pela contratada, discriminados no contrato e na nota fiscal, na fatura ou no recibo de prestação de serviços, não integram a base de cálculo da retenção, desde que comprovados, de acordo com o artigo 116 da IN RFB n° 2.110/2022.
+
+Para contratos que preveem aquisição de materiais ou de equipamentos, exceto manuais, sem discriminação de valores, mas, estando comprovados e discriminados em nota fiscal, tais valores não integrarão a base de cálculo para a retenção. Contudo, dependendo do serviço, não podem ultrapassar a determinado percentual, conforme especificações no artigo 117 da IN RFB n° 2.110/2022.
+
+Os equipamentos obrigatórios para execução do serviço, quando discriminados em nota fiscal e com valores constantes em contrato, não integram a base de cálculo, porém, se não houver discriminação, a base de cálculo para serviços em geral deverá corresponder a no mínimo 50% do valor bruto da nota fiscal, observados percentuais específicos no caso de construção civil, conforme o artigo 118 da IN RFB n° 2.110/2022.
+
+Na falta de discriminação de valores na nota fiscal, na fatura ou no recibo de prestação de serviços, a base de cálculo da retenção será o seu valor bruto, ainda que exista previsão contratual para o fornecimento de material ou a utilização de equipamento, com ou sem discriminação de valores em contrato, de acordo com o artigo 119 da IN RFB n° 2.110/2022.
+
+DEDUÇÃO DA BASE DE CÁLCULO - Poderão ser deduzidas da base de cálculo da retenção as parcelas que estiverem discriminadas na nota fiscal, na fatura ou no recibo de prestação de serviços, que correspondam ao custo da alimentação in natura fornecida pela contratada, de acordo com os programas de alimentação aprovados pelo MTE, e ao fornecimento de vale-transporte, de acordo com o artigo 120 da IN RFB n° 2.110/2022.
+
+NÃO OCORRÊNCIA DA RETENÇÃO - A contratada não sofrerá retenção, conforme o artigo 114 da IN RFB n° 2.110/2022, nas seguintes hipóteses:
+
+a) contratação de serviços prestados por trabalhadores avulsos por intermédio de sindicato da categoria ou Ogmo;
+
+b) empreitada total (art. 7°, caput, inciso III, e § 1°, da IN RFB n° 2.021/2021);
+
+c) contratação de serviços prestados por entidade beneficente de assistência social abrangida por imunidade tributária relativa às contribuições sociais;
+
+d) pessoa física, inclusive na condição de contribuinte individual equiparado a empresa, na hipótese de ser contratante de serviços;
+
+e) contratação de serviços de transporte de cargas;
+
+f) empreitada realizada nas dependências da contratada;
+
+g) aos órgãos públicos da administração direta, autarquias e fundações de direito público, na hipótese de serem contratantes de obra de construção civil, reforma ou acréscimo, mediante empreitada total, observados a obrigatoriedade de retenção prevista no § 2° e o disposto no art. 135, § 2°, inciso II da IN RFB n° 2.110/2022.
+
+
+DISPENSA DA RETENÇÃO - De acordo com o artigo 115 da IN RFB n° 2.110/2022, a contratante fica dispensada de efetuar a retenção:
+
+a) quando o valor correspondente a 11% dos serviços contidos em cada nota fiscal, fatura ou recibo de prestação de serviços for inferior a R$ 10,00;
+
+b) quando a contratada não possuir empregados, o serviço for prestado pessoalmente pelo titular ou sócio e o seu faturamento do mês anterior for igual ou inferior a duas vezes o limite máximo do salário-de-contribuição, cumulativamente, ou seja, os três requisitos cumpridos na mesma operação;
+
+c) quando a contratação envolver somente serviços profissionais relativos ao exercício de profissão regulamentada, ou serviços de treinamento e ensino, desde que prestados pessoalmente pelos sócios, sem o concurso de empregados ou de outros contribuintes individuais.
+
+COMPENSAÇÃO E RESTITUIÇÃO - O valor retido ao INSS poderá ser compensado com as contribuições devidas à Previdência Social ou ser objeto de pedido de restituição por qualquer estabelecimento da empresa contratada, de acordo com o artigo 91 da IN RFB n° 2.055/2021.
+
+REONERAÇÃO - A partir de 2025 até 2027, as empresas optantes pela desoneração da folha de pagamento tem retenção de 3,5% de INSS sobre os serviços prestados, mediante cessão de mão-de-obra ou empreitada, de acordo com os artigos 10 e 11 da IN RFB nº 2.053/2021.
+
+SIMPLES NACIONAL - Estão dispensados da retenção previdenciária os prestadores de serviços optantes pelo Simples Nacional, nos Anexos I, II, III e, V , na forma do artigo 167 da IN RFB n° 2.110/2022. Em exceção, devem ser observadas as regras trazidas nesta ferramenta para as empresas optantes pelo Simples Nacional enquadradas no Anexo IV, conforme o artigo 166 da IN RFB n° 2.110/2022.
+
+Para verificar o enquadramento desta atividade no Simples Nacional, pesquise pelo código CNAE na ferramenta regimes tributários."
+1.04;1.Serviços de informática e congêneres;Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres;SIM;;;;INAPLICABILIDADE DA RETENÇÃO - Não é cabível a retenção do imposto pelo tomador.;NÃO;1,50%;1708;20;"HIPÓTESE DE RETENÇÃO - Deverá ser retido o imposto de renda na fonte sobre o valor pago ou creditado por pessoa jurídica à pessoa jurídica, civil ou mercantil, de serviço de natureza profissional de informática e congêneres, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 23/86, c/c o artigo 714 do RIR/2018).
+
+CONSULTAS RELACIONADAS - De acordo com as SC Cosit n° 407/2017 e 243/2017, as operações relativas ao desenvolvimento de software desenvolvido e licenciado sob encomenda (exclusivo) estão sujeitas à incidência do imposto de renda na fonte. Entretanto. não se submete a essa retenção o software desenvolvido e licenciado de forma geral, não exclusiva (software de prateleira), utilizável em diversos tipos de segmento de mercado, bem como aquele da espécie customizável.
+
+Em relação aos serviços de manutenção e suporte técnico estão sujeitos à retenção, caso os referidos serviços estejam englobados na atividade de desenvolvimento de softwares sob encomenda para uso exclusivo, ou de melhorias ou novas funcionalidades para essas espécies, caso contrário, não estão a essa retenção os serviços de manutenção e suporte técnico vinculados a softwares de uso geral.
+
+HIPÓTESE DE NÃO RETENÇÃO - Condomínios edilícios: não são considerados sociedades em comum, conforme dispõem o artigo 167 do RIR/2018 e artigo 44 da Lei n° 10.406/2002, e por não possuir condição de pessoa jurídica, estão desobrigados de efetuar retenção na fonte de imposto de renda, segundo a SC n° 10.008/2020, da 10ª Região Fiscal.
+
+Software de uso geral: não se submetem a retenção do imposto de renda os serviços de manutenção e suporte técnico vinculados a softwares de uso geral, conforme disposto na SC Cosit n° 407/2017.
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+PRESTADOR IMUNE / ISENTO / SIMPLES NACIONAL - É dispensada a retenção quando o serviço é prestado por pessoa jurídica imune ou isenta ou por pessoa jurídica optante pelo Simples Nacional (IN RFB n° 765/2007, c/c os artigos 181 a 184 do RIR/2018).
+
+VALOR MÍNIMO - É dispensada a retenção quando o valor do imposto que seria retido for igual ou inferior a R$ 10,00 (Lei n° 9.430/96, artigo 67).
+
+IMPOSTO DEVIDO PELO PRESTADOR - O imposto retido será considerado antecipação do imposto devido pela prestadora do serviço (IN SRF n° 23/86, c/c o artigo 717 do RIR/2018).";NÃO;4,65%;5952;20;"REGRA GERAL - Em regra geral, estão sujeitos à retenção os serviços profissionais de informática e congêneres referente a elaboração de programas de computadores, inclusive de jogos eletrônicos, listados no artigo 714 do RIR/2018, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 459/2004, artigo 1°, § 2°).
+
+HIPÓTESE DE RETENÇÃO - A retenção ocorre no valor pago por uma pessoa jurídica a outra pessoa jurídica, ambas de direito privado, inclusive feito por associações, entidades sindicais, federações, confederações, centrais sindicais e serviços sociais autônomos, sociedades simples, cooperativas, fundações privadas e condomínios (IN SRF n° 459/2004, artigo 1°, § 1°).
+
+CONSULTAS RELACIONADAS - De acordo com as SC Cosit n° 407/2017 (CSLL e PIS/Cofins) e 243/2017 (CSLL e PIS/Cofins), as operações relativas ao desenvolvimento de software desenvolvido e licenciado sob encomenda (exclusivo) estão sujeitas à incidência da retenção das contribuições sociais (CSLL, PIS e Cofins). Entretanto. não se submete a essa retenção o software desenvolvido e licenciado de forma geral, não exclusiva (software de prateleira), utilizável em diversos tipos de segmento de mercado, bem como aquele da espécie customizável.
+
+Em relação aos serviços de manutenção e suporte técnico estão sujeitos à retenção, caso os referidos serviços estejam englobados na atividade de desenvolvimento de softwares sob encomenda para uso exclusivo, ou de melhorias ou novas funcionalidades para essas espécies, caso contrário, não estão a essa retenção os serviços de manutenção e suporte técnico vinculados a softwares de uso geral.
+
+CSLL - PRESTADOR - ISENÇÃO - Há previsão de isenção da CSLL em relação aos serviços prestados por instituições de caráter filantrópico, recreativo, cultural e científico e as associações civis que prestem os serviços para os quais houverem sido instituídas e os coloquem à disposição do grupo de pessoas a que se destinam, sem fins lucrativos, de acordo com o artigo 13 da IN RFB n° 1.700/2017.
+
+PIS/Cofins - PRESTADOR - ISENÇÃO - Há previsão de isenção do PIS e da Cofins, em relação à receita, nos serviços prestados por templos de qualquer culto, partidos políticos, instituições de educação e de assistência social, instituições de caráter filantrópico, recreativo, cultural, científico e associações, sindicatos, federações e confederações, serviços sociais autônomos, conselhos de fiscalização de profissões regulamentadas, fundações de direito privado, condomínios de proprietários de imóveis residenciais ou comerciais, pela Organização das Cooperativas Brasileiras (OCB) e pelas Organizações Estaduais de Cooperativas (IN RFB n° 2.121/2022, artigos 8° e 23).
+
+Especificamente em relação à Cofins, somente caberá a isenção em relação às receitas derivadas de suas atividades próprias (IN RFB n° 2.121/2022, artigo 23, § 2°).
+
+RECOLHIMENTO INDIVIDUALIZADO - Em serviços amparados por isenção (ou serviços em que o prestador seja isento), não incidência ou alíquota zero, inclusive medida judicial, de uma ou mais das contribuições, o pagamento sofrerá a retenção das demais não beneficiadas, individualmente (IN SRF n° 459/2004, artigo 2°, § 2°).
+
+O recolhimento da contribuição social retida será efetuado em DARF, por meio dos seguintes códigos:
+
+- 5987 - CSLL;
+
+- 5979 - PIS;
+
+- 5960 - Cofins.
+
+VALOR MÍNIMO - É dispensada a retenção de igual ou inferior a R$ 10,00, exceto no DARF eletrônico emitido por meio do SIAFI (Lei n° 10.833/2003, artigo 31, § 3°).
+
+SIMPLES NACIONAL - É dispensada a retenção quando o serviço for prestado por pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 3°). Não é obrigatória a retenção quando o tomador do serviço for pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 1°, § 6°).
+
+COOPERATIVA - Não haverá retenção de CSLL nos atos cooperados de cooperativas (IN SRF n° 459/2004, artigo 5°).
+
+INFORMAÇÃO NO DOCUMENTO FISCAL - O valor da retenção deve ser informado no documento fiscal (IN SRF n° 459/2004, artigo 1°, § 10). O prestador do serviço deverá informar no documento fiscal os valores a serem retidos pela fonte pagadora, inclusive, as condições de isenção, não incidência, alíquota zero ou medida judicial, com o respectivo enquadramento legal para não sofrer a retenção de todos os tributos conforme a natureza do serviço (IN SRF n° 459/2004, artigo 2°, §§ 1° a 3°).";SIM;;;;"Para este serviço, não há retenção previdenciária, de acordo com o artigo 113 da IN RFB n° 2.110/2022.
+
+Conforme Solução de Consulta CODAC n° 285/2014 a prestação de serviços de elaboração de programas e licenciamento de sistemas de informática não está sujeita à retenção previdenciária, por ausência de previsão legal."
+1.05;1.Serviços de informática e congêneres;Licenciamento ou cessão de direito de uso de programas de computação;SIM;;;;INAPLICABILIDADE DA RETENÇÃO - Não é cabível a retenção do imposto pelo tomador.;NÃO;1,50%;1708;20;"HIPÓTESE DE RETENÇÃO - O pagamento ou crédito por pessoa jurídica de direito privado a outra pessoa jurídica pelo licenciamento ou cessão de direito de uso de software terá retenção se o contrato estabelecer a prestação de serviço profissional de programação, prevista no inciso XXX do § 1° do artigo 714 do RIR/2018 (SC Cosit n° 157/2023).
+
+Quando a licença de uso refere-se ao software desenvolvido por encomenda para uso exclusivo do encomendante, é evidenciado o serviço de programação. (SC Cosit n° 243/2017)
+
+INAPLICABILIDADE DA RETENÇÃO - As importâncias pagas ou creditadas por pessoas jurídicas a outras pessoas jurídicas pelo licenciamento ou cessão de uso de software sem que o contrato estabeleça a prestação do serviço de programação, não estão sujeitas à incidência do IR na fonte, o que pode ocorrer, por exemplo, com os softwares desenvolvidos para utilização de usuários em geral. (SC Cosit n° 157/2023; SC Cosit n° 243/2017).
+
+CONSULTAS RELACIONADAS - De acordo com a SC n° 481/2006, da 8ª Região Fiscal, o pagamento sobre o licenciamento, inclusive atualização, não é passível de incidência do imposto de renda na fonte, desde que, o contrato não refira a desenvolvimento, atualizações ou alterações do programa (programação), suporte técnico (assessoria técnica) entre outros serviços correlatos, inclusive treinamentos.
+
+A SC Cosit n° 130/2016, reafirma a não retenção quando não caracterizar remuneração de serviços de natureza profissional, as importâncias pagas ou creditadas por pessoa jurídica a outra pessoa jurídica pelo licenciamento de programas de computador - customizáveis ou não customizáveis - produzidos ou comercializados em série, prontos para o uso, não desenvolvidos sob encomenda.
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+PRESTADOR IMUNE / ISENTO / SIMPLES NACIONAL - É dispensada a retenção quando o serviço é prestado por pessoa jurídica imune ou isenta ou por pessoa jurídica optante pelo Simples Nacional (IN RFB n° 765/2007, c/c os artigos 181 a 184 do RIR/2018).
+
+VALOR MÍNIMO - É dispensada a retenção quando o valor do imposto que seria retido for igual ou inferior a R$ 10,00 (Lei n° 9.430/96, artigo 67).
+
+IMPOSTO DEVIDO PELO PRESTADOR - O imposto retido será considerado antecipação do imposto devido pela prestadora do serviço (IN SRF n° 23/86, c/c o artigo 717 do RIR/2018).";NÃO;4,65%;5952;20;"HIPÓTESE DE RETENÇÃO - O pagamento ou crédito por pessoa jurídica de direito privado a outra pessoa jurídica pelo licenciamento ou cessão de direito de uso de software terá retenção se o contrato estabelecer a prestação de serviço profissional de programação. (SC Cosit n° 157/2023 (CSLL e PIS/Cofins); IN SRF n° 459/2004, artigo 1°, § 2°, inciso IV).
+
+Quando a licença de uso refere-se ao software desenvolvido por encomenda para uso exclusivo do encomendante, é evidenciado o serviço de programação. (SC Cosit n° 243/2017)
+
+INAPLICABILIDADE DA RETENÇÃO - As importâncias pagas ou creditadas por pessoas jurídicas a outras pessoas jurídicas pelo licenciamento ou cessão de uso de software sem que o contrato estabeleça a prestação do serviço de programação, não estão sujeitas à incidência de CSRF, o que pode ocorrer, por exemplo, com os softwares desenvolvidos para utilização de usuários em geral. (SC Cosit n° 157/2023 (CSLL e PIS/Cofins); SC Cosit n° 243/2017).
+
+CONSULTAS RELACIONADAS - De acordo com a SC n° 481/2006 (CSLL e PIS/Cofins), da 8ª Região Fiscal, o pagamento sobre o licenciamento, inclusive atualização, não é passível de incidência da retenção das contribuições sociais, desde que, o contrato não refira a desenvolvimento, atualizações ou alterações do programa (programação), suporte técnico (assessoria técnica) entre outros serviços correlatos, inclusive treinamentos.
+
+A SC Cosit n° 130/2016 (CSLL e PIS/Cofins), reafirma a não retenção quando não caracterizar remuneração de serviços de natureza profissional, as importâncias pagas ou creditadas por pessoa jurídica a outra pessoa jurídica pelo licenciamento de programas de computador - customizáveis ou não customizáveis - produzidos ou comercializados em série, prontos para o uso, não desenvolvidos sob encomenda.
+
+CSLL - PRESTADOR - ISENÇÃO - Há previsão de isenção da CSLL em relação aos serviços prestados por instituições de caráter filantrópico, recreativo, cultural e científico e as associações civis que prestem os serviços para os quais houverem sido instituídas e os coloquem à disposição do grupo de pessoas a que se destinam, sem fins lucrativos, de acordo com o artigo 13 da IN RFB n° 1.700/2017.
+
+PIS/Cofins - PRESTADOR - ISENÇÃO - Há previsão de isenção do PIS e da Cofins, em relação à receita, nos serviços prestados por templos de qualquer culto, partidos políticos, instituições de educação e de assistência social, instituições de caráter filantrópico, recreativo, cultural, científico e associações, sindicatos, federações e confederações, serviços sociais autônomos, conselhos de fiscalização de profissões regulamentadas, fundações de direito privado, condomínios de proprietários de imóveis residenciais ou comerciais, pela Organização das Cooperativas Brasileiras (OCB) e pelas Organizações Estaduais de Cooperativas (IN RFB n° 2.121/2022, artigos 8° e 23).
+
+Especificamente em relação à Cofins, somente caberá a isenção em relação às receitas derivadas de suas atividades próprias (IN RFB n° 2.121/2022, artigo 23, § 2°).
+
+RECOLHIMENTO INDIVIDUALIZADO - Em serviços amparados por isenção (ou serviços em que o prestador seja isento), não incidência ou alíquota zero, inclusive medida judicial, de uma ou mais das contribuições, o pagamento sofrerá a retenção das demais não beneficiadas, individualmente (IN SRF n° 459/2004, artigo 2°, § 2°).
+
+O recolhimento da contribuição social retida será efetuado em DARF, por meio dos seguintes códigos:
+
+- 5987 - CSLL;
+
+- 5979 - PIS;
+
+- 5960 - Cofins.
+
+VALOR MÍNIMO - É dispensada a retenção de igual ou inferior a R$ 10,00, exceto no DARF eletrônico emitido por meio do SIAFI (Lei n° 10.833/2003, artigo 31, § 3°).
+
+SIMPLES NACIONAL - É dispensada a retenção quando o serviço for prestado por pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 3°). Não é obrigatória a retenção quando o tomador do serviço for pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 1°, § 6°).
+
+COOPERATIVA - Não haverá retenção de CSLL nos atos cooperados de cooperativas (IN SRF n° 459/2004, artigo 5°).
+
+INFORMAÇÃO NO DOCUMENTO FISCAL - O valor da retenção deve ser informado no documento fiscal (IN SRF n° 459/2004, artigo 1°, § 10). O prestador do serviço deverá informar no documento fiscal os valores a serem retidos pela fonte pagadora, inclusive, as condições de isenção, não incidência, alíquota zero ou medida judicial, com o respectivo enquadramento legal para não sofrer a retenção de todos os tributos conforme a natureza do serviço (IN SRF n° 459/2004, artigo 2°, §§ 1° a 3°).";SIM;;;;"Para este serviço, não há retenção previdenciária, de acordo com o artigo 113 da IN RFB n° 2.110/2022.
+
+Conforme Solução de Consulta CODAC n° 285/2014, a prestação de serviços de elaboração de programas e licenciamento de sistemas de informática não está sujeita à retenção previdenciária, por ausência de previsão legal."
+1.06;1.Serviços de informática e congêneres;Assessoria e consultoria em informática.;SIM;2,00%;;;INAPLICABILIDADE DA RETENÇÃO - Não é cabível a retenção do imposto pelo tomador.;NÃO;1,50%;1708;20;"HIPÓTESE DE RETENÇÃO - Deverá ser retido o imposto de renda na fonte sobre o valor pago ou creditado por pessoa jurídica à pessoa jurídica, civil ou mercantil, de serviço de natureza profissional de informática e congêneres, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 23/86, c/c o artigo 714 do RIR/2018).
+
+CONSULTAS RELACIONADAS - De acordo com a SC n° 632/2004, da 7ª Região Fiscal, os rendimentos decorrentes de contrato de prestação de serviços de programação, desenvolvimento e implantação de sistemas, elaboração de projeto de hardware, bem como a manutenção destes, assistência e quaisquer serviços relativos a engenharia no ramo da informática estão sujeitos à incidência do imposto de renda na fonte.
+
+Segundo o Decisão n° 68/2000, da 8ª Região Fiscal, a prestação de serviços de manutenção de programas (software) se sujeita à retenção do imposto de renda na fonte. O mesmo se aplica à atualização de programa, caso possa ser caracterizado como serviço de programação.
+
+HIPÓTESE DE NÃO RETENÇÃO - Condomínios edilícios: não são considerados sociedades em comum, conforme dispõem o artigo 167 do RIR/2018 e artigo 44 da Lei n° 10.406/2002, e por não possuir condição de pessoa jurídica, estão desobrigados de efetuar retenção na fonte de imposto de renda, segundo a SC n° 10.008/2020, da 10ª Região Fiscal.
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+PRESTADOR IMUNE / ISENTO / SIMPLES NACIONAL - É dispensada a retenção quando o serviço é prestado por pessoa jurídica imune ou isenta ou por pessoa jurídica optante pelo Simples Nacional (IN RFB n° 765/2007, c/c os artigos 181 a 184 do RIR/2018).
+
+VALOR MÍNIMO - É dispensada a retenção quando o valor do imposto que seria retido for igual ou inferior a R$ 10,00 (Lei n° 9.430/96, artigo 67).
+
+IMPOSTO DEVIDO PELO PRESTADOR - O imposto retido será considerado antecipação do imposto devido pela prestadora do serviço (IN SRF n° 23/86, c/c o artigo 717 do RIR/2018).";NÃO;4,65%;5952;20;"REGRA GERAL - Em regra geral, estão sujeitos à retenção os serviços de profissionais de assessoria e consultoria em informática, listados no artigo 714 do RIR/2018, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 459/2004, artigo 1°, § 2°).
+
+HIPÓTESE DE RETENÇÃO - A retenção ocorre no valor pago por uma pessoa jurídica a outra pessoa jurídica, ambas de direito privado, inclusive feito por associações, entidades sindicais, federações, confederações, centrais sindicais e serviços sociais autônomos, sociedades simples, cooperativas, fundações privadas e condomínios (IN SRF n° 459/2004, artigo 1°, § 1°).
+
+CONSULTAS RELACIONADAS - De acordo com as SC n° 47/2012 (PIS) e n° 48/2012 (Cofins), ambas da 8ª Região Fiscal, os rendimentos decorrentes de contrato de prestação de serviços de assessoria e consultoria em informática, desenvolvimento e implantação de programa (software) por encomenda para uso exclusivo que inclua fornecimento de suporte técnico, atualização de programas, alterações, treinamentos ou serviços, elaboração de projetos de hardware, customização, manutenção e suporte técnico remoto estão sujeitos à retenção na fonte das contribuições sociais.
+
+Não são passíveis de retenção a comercialização do software produzido em série, bem como de suas atualizações, a licença de uso ou aluguel em caráter permanente ou provisória de cópia de software de uso geral além da manutenção e o suporte técnico remoto de software.
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+CSLL - PRESTADOR - ISENÇÃO - Há previsão de isenção da CSLL em relação aos serviços prestados por instituições de caráter filantrópico, recreativo, cultural e científico e as associações civis que prestem os serviços para os quais houverem sido instituídas e os coloquem à disposição do grupo de pessoas a que se destinam, sem fins lucrativos, de acordo com o artigo 13 da IN RFB n° 1.700/2017.
+
+PIS/Cofins - PRESTADOR - ISENÇÃO - Há previsão de isenção do PIS e da Cofins, em relação à receita, nos serviços prestados por templos de qualquer culto, partidos políticos, instituições de educação e de assistência social, instituições de caráter filantrópico, recreativo, cultural, científico e associações, sindicatos, federações e confederações, serviços sociais autônomos, conselhos de fiscalização de profissões regulamentadas, fundações de direito privado, condomínios de proprietários de imóveis residenciais ou comerciais, pela Organização das Cooperativas Brasileiras (OCB) e pelas Organizações Estaduais de Cooperativas (IN RFB n° 2.121/2022, artigos 8° e 23).
+
+Especificamente em relação à Cofins, somente caberá a isenção em relação às receitas derivadas de suas atividades próprias (IN RFB n° 2.121/2022, artigo 23, § 2°).
+
+RECOLHIMENTO INDIVIDUALIZADO - Em serviços amparados por isenção (ou serviços em que o prestador seja isento), não incidência ou alíquota zero, inclusive medida judicial, de uma ou mais das contribuições, o pagamento sofrerá a retenção das demais não beneficiadas, individualmente (IN SRF n° 459/2004, artigo 2°, § 2°).
+
+O recolhimento da contribuição social retida será efetuado em DARF, por meio dos seguintes códigos:
+
+- 5987 - CSLL;
+
+- 5979 - PIS;
+
+- 5960 - Cofins.
+
+VALOR MÍNIMO - É dispensada a retenção de igual ou inferior a R$ 10,00, exceto no DARF eletrônico emitido por meio do SIAFI (Lei n° 10.833/2003, artigo 31, § 3°).
+
+SIMPLES NACIONAL - É dispensada a retenção quando o serviço for prestado por pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 3°). Não é obrigatória a retenção quando o tomador do serviço for pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 1°, § 6°).
+
+COOPERATIVA - Não haverá retenção de CSLL nos atos cooperados de cooperativas (IN SRF n° 459/2004, artigo 5°).
+
+INFORMAÇÃO NO DOCUMENTO FISCAL - O valor da retenção deve ser informado no documento fiscal (IN SRF n° 459/2004, artigo 1°, § 10). O prestador do serviço deverá informar no documento fiscal os valores a serem retidos pela fonte pagadora, inclusive, as condições de isenção, não incidência, alíquota zero ou medida judicial, com o respectivo enquadramento legal para não sofrer a retenção de todos os tributos conforme a natureza do serviço (IN SRF n° 459/2004, artigo 2°, §§ 1° a 3°).";SIM;;;;Para este serviço, não há retenção previdenciária, de acordo com o artigo 113 da IN RFB n° 2.110/2022.
+1.07;1.Serviços de informática e congêneres;Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados;SIM;2,00%;;;INAPLICABILIDADE DA RETENÇÃO - Não é cabível a retenção do imposto pelo tomador.;NÃO;1,50%;1708;20;"HIPÓTESE DE RETENÇÃO - O pagamento ou crédito por pessoa jurídica de direito privado a outra pessoa jurídica pelo suporte técnico e/ou manutenção de programa de computador desenvolvido sob encomenda, terá retenção por se tratar de prestação de serviço profissional de programação, prevista no inciso XXX do § 1º do artigo 714 do RIR/2018. (IN SRF n° 23/86; SC Cosit n° 407/2017; SC Cosit n° 243/2017)
+
+CONSULTAS RELACIONADAS - De acordo com as SC Cosit n° 407/2017 e 243/2017, a manutenção e suporte técnico estão sujeitos à retenção, caso os referidos serviços estejam englobados na atividade de desenvolvimento de softwares sob encomenda para uso exclusivo, ou de melhorias ou novas funcionalidades para essas espécies, caso contrário, não estão sujeitos a essa retenção os serviços de manutenção e suporte técnico vinculados a softwares de uso geral.
+
+HIPÓTESE DE NÃO RETENÇÃO - As importâncias pagas ou creditadas por pessoas jurídicas a outras pessoas jurídicas pelo suporte técnico e/ou manutenção de programa de computador de uso geral, bem como pelo suporte de sites de internet não estão sujeitas à retenção, por não se enquadrarem como serviço profissional de programação. (SC Cosit n° 407/2017; SC Cosit n° 243/2017; SC Cosit n° 230/2017)
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+PRESTADOR IMUNE / ISENTO / SIMPLES NACIONAL - É dispensada a retenção quando o serviço é prestado por pessoa jurídica imune ou isenta ou por pessoa jurídica optante pelo Simples Nacional (IN RFB n° 765/2007, c/c os artigos 181 a 184 do RIR/2018).
+
+VALOR MÍNIMO - É dispensada a retenção quando o valor do imposto que seria retido for igual ou inferior a R$ 10,00 (Lei n° 9.430/96, artigo 67).
+
+IMPOSTO DEVIDO PELO PRESTADOR - O imposto retido será considerado antecipação do imposto devido pela prestadora do serviço (IN SRF n° 23/86, c/c o artigo 717 do RIR/2018).";NÃO;4,65%;5952;20;"REGRA GERAL - Em regra geral, estão sujeitos à retenção os serviços de profissionais de suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados, listados no artigo 714 do RIR/2018, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 459/2004, artigo 1°, § 2°).
+
+HIPÓTESE DE RETENÇÃO - O pagamento por pessoa jurídica de direito privado a outra pessoa jurídica pelo suporte técnico e/ou manutenção de programa de computador desenvolvido sob encomenda, terá retenção por se tratar de prestação de serviço profissional de programação. (IN SRF n° 459/2004, artigo 1º, § 2º, inciso IV; SC Cosit n° 407/2017, assuntos: CSLL e PIS/Cofins; SC Cosit n° 243/2017, assuntos: CSLL e PIS/Cofins)
+
+Embora o STF já não compreenda software de uso geral como mercadoria, enquanto não forem reformadas as SC Cosit n° 407/2017, assuntos: CSLL e PIS/Cofins e SC Cosit n° 243/2017, assuntos: CSLL e PIS/Cofins, ainda haverá respaldo para aplicar a retenção das contribuições sociais sobre a manutenção e suporte técnico de programas de computador de uso geral, com apego ao fundamento do inciso II, § 2º do artigo 1º da IN SRF n° 459/2004, por tratá-lo como bem.
+
+CONSULTAS RELACIONADAS - De acordo com as SC Cosit n° 407/2017 (CSLL e PIS/Cofins) e 243/2017 (CSLL e PIS/Cofins) sujeitam-se à retenção das contribuições as operações relativas à manutenção e ao suporte técnico de softwares de uso geral, bem como de uso exclusivo desenvolvido sob encomenda, com a finalidade de mantê-los atualizados.
+
+HIPÓTESE DE NÃO RETENÇÃO - A manutenção e o suporte técnico de programas de computador de uso geral, quando forem feitas de forma isolada, como mero conserto de bem defeituoso. (IN SRF n° 459/2004, artigo 1º, § 2º, inciso II)
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+CSLL - PRESTADOR - ISENÇÃO - Há previsão de isenção da CSLL em relação aos serviços prestados por instituições de caráter filantrópico, recreativo, cultural e científico e as associações civis que prestem os serviços para os quais houverem sido instituídas e os coloquem à disposição do grupo de pessoas a que se destinam, sem fins lucrativos, de acordo com o artigo 13 da IN RFB n° 1.700/2017.
+
+PIS/Cofins - PRESTADOR - ISENÇÃO - Há previsão de isenção do PIS e da Cofins, em relação à receita, nos serviços prestados por templos de qualquer culto, partidos políticos, instituições de educação e de assistência social, instituições de caráter filantrópico, recreativo, cultural, científico e associações, sindicatos, federações e confederações, serviços sociais autônomos, conselhos de fiscalização de profissões regulamentadas, fundações de direito privado, condomínios de proprietários de imóveis residenciais ou comerciais, pela Organização das Cooperativas Brasileiras (OCB) e pelas Organizações Estaduais de Cooperativas (IN RFB n° 2.121/2022, artigos 8° e 23).
+
+Especificamente em relação à Cofins, somente caberá a isenção em relação às receitas derivadas de suas atividades próprias (IN RFB n° 2.121/2022, artigo 23, § 2°).
+
+RECOLHIMENTO INDIVIDUALIZADO - Em serviços amparados por isenção (ou serviços em que o prestador seja isento), não incidência ou alíquota zero, inclusive medida judicial, de uma ou mais das contribuições, o pagamento sofrerá a retenção das demais não beneficiadas, individualmente (IN SRF n° 459/2004, artigo 2°, § 2°).
+
+O recolhimento da contribuição social retida será efetuado em DARF, por meio dos seguintes códigos:
+
+- 5987 - CSLL;
+
+- 5979 - PIS;
+
+- 5960 - Cofins.
+
+VALOR MÍNIMO - É dispensada a retenção de igual ou inferior a R$ 10,00, exceto no DARF eletrônico emitido por meio do SIAFI (Lei n° 10.833/2003, artigo 31, § 3°).
+
+SIMPLES NACIONAL - É dispensada a retenção quando o serviço for prestado por pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 3°). Não é obrigatória a retenção quando o tomador do serviço for pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 1°, § 6°).
+
+COOPERATIVA - Não haverá retenção de CSLL nos atos cooperados de cooperativas (IN SRF n° 459/2004, artigo 5°).
+
+INFORMAÇÃO NO DOCUMENTO FISCAL - O valor da retenção deve ser informado no documento fiscal (IN SRF n° 459/2004, artigo 1°, § 10). O prestador do serviço deverá informar no documento fiscal os valores a serem retidos pela fonte pagadora, inclusive, as condições de isenção, não incidência, alíquota zero ou medida judicial, com o respectivo enquadramento legal para não sofrer a retenção de todos os tributos conforme a natureza do serviço (IN SRF n° 459/2004, artigo 2°, §§ 1° a 3°).";NÃO;;;;"REGRA GERAL - Para este serviço, há retenção previdenciária quando houver prestação de serviço de instalação e manutenção de equipamentos de informática, a supervisão de rede, de banco de dados e internet, no local ou por conexão remota, quando indispensáveis ao funcionamento regular e permanente da empresa e desde que a contratada disponibilize equipe sempre pronta para atender às necessidades da empresa contratante, de acordo com o artigo 112, inciso XIV, da IN RFB n° 2.110/2022 e Solução de Consulta COSIT n° 211/2010.
+
+A empresa contratante de serviços prestados mediante cessão de mão-de-obra ou empreitada, inclusive em regime de trabalho temporário, deverá reter 11% do valor bruto da nota fiscal, da fatura ou do recibo de prestação de serviços, e recolher à Previdência Social, identificado com a denominação social e o CNPJ da empresa contratada. O destaque do valor retido deverá produzir efeito como parcela dedutível no ato da quitação da nota fiscal, da fatura ou do recibo de prestação de serviços, sem alteração do valor bruto, de acordo com o artigo 110 da IN RFB n° 2.110/2022.
+
+CONSULTAS RELACIONADAS - Conforme a Solução de Consulta n° 253/2014, não há a incidência da retenção de contribuição previdenciária de 11% sobre o valor bruto da nota fiscal, fatura ou recibo da prestação de serviços de suporte técnico em programas e sistemas de computador (softwares), em face da ausência de previsão legal.
+
+Os serviços de instalação e de manutenção de equipamentos de informática (hardwares), quando indispensáveis ao funcionamento regular e permanente da empresa e desde que a contratada disponibilize equipe sempre pronta para atender às necessidades da empresa contratante sujeitam-se à retenção de contribuição previdenciária no percentual de 11%.
+
+
+CONCEITO DE CESSÃO DE MÃO-DE-OBRA - Haverá retenção previdenciária de 11% de INSS se o serviço for contratado mediante cessão de mão-de-obra. Entende-se por cessão de mão-de-obra a colocação à disposição da empresa contratante, em suas dependências ou nas de terceiros, de trabalhadores que realizem serviços contínuos, relacionados ou não com sua atividade fim, quaisquer que sejam a natureza e a forma de contratação, inclusive por meio de trabalho temporário na forma da Lei n° 6.019/74, de acordo com o artigo 108 da IN RFB n° 2.110/2022.
+
+BASE DE CÁLCULO - Os valores de materiais ou de equipamentos, próprios ou de terceiros, exceto os equipamentos manuais, fornecidos pela contratada, discriminados no contrato e na nota fiscal, na fatura ou no recibo de prestação de serviços, não integram a base de cálculo da retenção, desde que comprovados, de acordo com o artigo 116 da IN RFB n° 2.110/2022.
+
+Para contratos que preveem aquisição de materiais ou de equipamentos, exceto manuais, sem discriminação de valores, mas, estando comprovados e discriminados em nota fiscal, tais valores não integrarão a base de cálculo para a retenção. Contudo, dependendo do serviço, não podem ultrapassar a determinado percentual, conforme especificações no artigo 117 da IN RFB n° 2.110/2022.
+
+Os equipamentos obrigatórios para execução do serviço, quando discriminados em nota fiscal e com valores constantes em contrato, não integram a base de cálculo, porém, se não houver discriminação, a base de cálculo deverá corresponder a no mínimo 50% do valor bruto da nota fiscal, observados percentuais específicos no caso de construção civil, conforme o artigo 118 da IN RFB n° 2.110/2022.
+
+Na falta de discriminação de valores na nota fiscal, na fatura ou no recibo de prestação de serviços, a base de cálculo da retenção será o seu valor bruto, ainda que exista previsão contratual para o fornecimento de material ou a utilização de equipamento, com ou sem discriminação de valores em contrato, de acordo com o artigo 119 da IN RFB n° 2.110/2022.
+
+DEDUÇÃO DA BASE DE CÁLCULO - Poderão ser deduzidas da base de cálculo da retenção as parcelas que estiverem discriminadas na nota fiscal, na fatura ou no recibo de prestação de serviços, que correspondam ao custo da alimentação in natura fornecida pela contratada, de acordo com os programas de alimentação aprovados pelo MTE, conforme a Lei n° 6.321/76, e ao fornecimento de vale-transporte, de conformidade com a legislação própria, de acordo com o artigo 120 da IN RFB n° 2.110/2022.
+
+NÃO OCORRÊNCIA DA RETENÇÃO - A contratada não sofrerá retenção, conforme o artigo 114 da IN RFB n° 2.110/2022, nas seguintes hipóteses:
+
+a) contratação de serviços prestados por trabalhadores avulsos por intermédio de sindicato da categoria ou Ogmo;
+
+b) empreitada total (art. 7°, caput, inciso III, e § 1°, da IN RFB n° 2.021/2021);
+
+c) contratação de serviços prestados por entidade beneficente de assistência social abrangida por imunidade tributária relativa às contribuições sociais;
+
+d) pessoa física, inclusive na condição de contribuinte individual equiparado a empresa, na hipótese de ser contratante de serviços;
+
+e) contratação de serviços de transporte de cargas;
+
+f) empreitada realizada nas dependências da contratada;
+
+g) aos órgãos públicos da administração direta, autarquias e fundações de direito público, na hipótese de serem contratantes de obra de construção civil, reforma ou acréscimo, mediante empreitada total, observados a obrigatoriedade de retenção prevista no § 2° e o disposto no art. 135, § 2°, inciso II da IN RFB n° 2.110/2022.
+
+
+DISPENSA DA RETENÇÃO - De acordo com o artigo 115 da IN RFB n° 2.110/2022, a contratante fica dispensada de efetuar a retenção:
+
+a) quando o valor correspondente a 11% dos serviços contidos em cada nota fiscal, fatura ou recibo de prestação de serviços for inferior a R$ 10,00;
+
+b) quando a contratada não possuir empregados, o serviço for prestado pessoalmente pelo titular ou sócio e o seu faturamento do mês anterior for igual ou inferior a duas vezes o limite máximo do salário-de-contribuição, cumulativamente, ou seja, os três requisitos cumpridos na mesma operação;
+
+c) quando a contratação envolver somente serviços profissionais relativos ao exercício de profissão regulamentada, ou serviços de treinamento e ensino, desde que prestados pessoalmente pelos sócios, sem o concurso de empregados ou de outros contribuintes individuais.
+
+COMPENSAÇÃO E RESTITUIÇÃO - O valor retido ao INSS poderá ser compensado com as contribuições devidas à Previdência Social ou ser objeto de pedido de restituição por qualquer estabelecimento da empresa contratada, de acordo com o artigo 91 da IN RFB n° 2.055/2021.
+
+REONERAÇÃO - A partir de 2025 até 2027, as empresas optantes pela desoneração da folha de pagamento tem retenção de 3,5% de INSS sobre os serviços prestados, mediante cessão de mão-de-obra ou empreitada, de acordo com os artigos 10 e 11 da IN RFB nº 2.053/2021.
+
+SIMPLES NACIONAL - Estão dispensados da retenção previdenciária os prestadores de serviços optantes pelo Simples Nacional, nos Anexos I, II, III e, V , na forma do artigo 167 da IN RFB n° 2.110/2022. Em exceção, devem ser observadas as regras trazidas nesta ferramenta para as empresas optantes pelo Simples Nacional enquadradas no Anexo IV, conforme o artigo 166 da IN RFB n° 2.110/2022.
+
+Para verificar o enquadramento desta atividade no Simples Nacional, pesquise pelo código CNAE na ferramenta regimes tributários."
+1.08;1.Serviços de informática e congêneres;Planejamento, confecção, manutenção e atualização de páginas eletrônicas.;SIM;2,00%;;;INAPLICABILIDADE DA RETENÇÃO - Não é cabível a retenção do imposto pelo tomador.;NÃO;1,50%;1708;20;"HIPÓTESE DE RETENÇÃO - Deverá ser retido o imposto de renda na fonte sobre o valor pago ou creditado por pessoa jurídica à pessoa jurídica, civil ou mercantil, de serviço de natureza profissional de informática e congêneres, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 23/86, c/c o artigo 714 do RIR/2018).
+
+HIPÓTESE DE NÃO RETENÇÃO - Condomínios edilícios: não são considerados sociedades em comum, conforme dispõem o artigo 167 do RIR/2018 e artigo 44 da Lei n° 10.406/2002, e por não possuir condição de pessoa jurídica, estão desobrigados de efetuar retenção na fonte de imposto de renda, segundo a SC n° 10.008/2020, da 10ª Região Fiscal.
+
+CONSIDERAÇÕES CASO CABÍVEL A RETENÇÃO
+PRESTADOR IMUNE / ISENTO / SIMPLES NACIONAL - É dispensada a retenção quando o serviço é prestado por pessoa jurídica imune ou isenta ou por pessoa jurídica optante pelo Simples Nacional (IN RFB n° 765/2007, c/c os artigos 181 a 184 do RIR/2018).
+
+VALOR MÍNIMO - É dispensada a retenção quando o valor do imposto que seria retido for igual ou inferior a R$ 10,00 (Lei n° 9.430/96, artigo 67).
+
+IMPOSTO DEVIDO PELO PRESTADOR - O imposto retido será considerado antecipação do imposto devido pela prestadora do serviço (IN SRF n° 23/86, c/c o artigo 717 do RIR/2018).";NÃO;4,65%;5952;20;"REGRA GERAL - Em regra geral, estão sujeitos à retenção os serviços de profissionais de planejamento, confecção, manutenção e atualização de páginas eletrônicas, listados no artigo 714 do RIR/2018, sendo irrelevante se a profissão é regulamentada ou não (IN SRF n° 459/2004, artigo 1°, § 2°).
+
+HIPÓTESE DE RETENÇÃO - A retenção ocorre no valor pago por uma pessoa jurídica a outra pessoa jurídica, ambas de direito privado, inclusive feito por associações, entidades sindicais, federações, confederações, centrais sindicais e serviços sociais autônomos, sociedades simples, cooperativas, fundações privadas e condomínios (IN SRF n° 459/2004, artigo 1°, § 1°).
+
+CSLL - PRESTADOR - ISENÇÃO - Há previsão de isenção da CSLL em relação aos serviços prestados por instituições de caráter filantrópico, recreativo, cultural e científico e as associações civis que prestem os serviços para os quais houverem sido instituídas e os coloquem à disposição do grupo de pessoas a que se destinam, sem fins lucrativos, de acordo com o artigo 13 da IN RFB n° 1.700/2017.
+
+PIS/Cofins - PRESTADOR - ISENÇÃO - Há previsão de isenção do PIS e da Cofins, em relação à receita, nos serviços prestados por templos de qualquer culto, partidos políticos, instituições de educação e de assistência social, instituições de caráter filantrópico, recreativo, cultural, científico e associações, sindicatos, federações e confederações, serviços sociais autônomos, conselhos de fiscalização de profissões regulamentadas, fundações de direito privado, condomínios de proprietários de imóveis residenciais ou comerciais, pela Organização das Cooperativas Brasileiras (OCB) e pelas Organizações Estaduais de Cooperativas (IN RFB n° 2.121/2022, artigos 8° e 23).
+
+Especificamente em relação à Cofins, somente caberá a isenção em relação às receitas derivadas de suas atividades próprias (IN RFB n° 2.121/2022, artigo 23, § 2°).
+
+RECOLHIMENTO INDIVIDUALIZADO - Em serviços amparados por isenção (ou serviços em que o prestador seja isento), não incidência ou alíquota zero, inclusive medida judicial, de uma ou mais das contribuições, o pagamento sofrerá a retenção das demais não beneficiadas, individualmente (IN SRF n° 459/2004, artigo 2°, § 2°).
+
+O recolhimento da contribuição social retida será efetuado em DARF, por meio dos seguintes códigos:
+
+- 5987 - CSLL;
+
+- 5979 - PIS;
+
+- 5960 - Cofins.
+
+VALOR MÍNIMO - É dispensada a retenção de igual ou inferior a R$ 10,00, exceto no DARF eletrônico emitido por meio do SIAFI (Lei n° 10.833/2003, artigo 31, § 3°).
+
+SIMPLES NACIONAL - É dispensada a retenção quando o serviço for prestado por pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 3°). Não é obrigatória a retenção quando o tomador do serviço for pessoa jurídica optante pelo Simples Nacional (IN SRF n° 459/2004, artigo 1°, § 6°).
+
+COOPERATIVA - Não haverá retenção de CSLL nos atos cooperados de cooperativas (IN SRF n° 459/2004, artigo 5°).
+
+INFORMAÇÃO NO DOCUMENTO FISCAL - O valor da retenção deve ser informado no documento fiscal (IN SRF n° 459/2004, artigo 1°, § 10). O prestador do serviço deverá informar no documento fiscal os valores a serem retidos pela fonte pagadora, inclusive, as condições de isenção, não incidência, alíquota zero ou medida judicial, com o respectivo enquadramento legal para não sofrer a retenção de todos os tributos conforme a natureza do serviço (IN SRF n° 459/2004, artigo 2°, §§ 1° a 3°).";NÃO;;;;Para este serviço, não há retenção previdenciária, de acordo com o artigo 113 da IN RFB n° 2.110/2022.
+1.09;1.Serviços de informática e congêneres;Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de conteúdos pelas prestadoras de Serviço de Acesso Condicionado, de que trata a Lei n° 12.485/2011, sujeita ao ICMS);NAO;2,00%;;;INAPLICABILIDADE DA RETENÇÃO - Não é cabível a retenção do imposto pelo tomador.;NÃO;;;;"INAPLICABILIDADE DA RETENÇÃO - O serviço de disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet não se sujeita à retenção na fonte de imposto de renda, por não se enquadrarem nas hipóteses previstas no artigo 714 do RIR/2018.
+
+CONSULTAS RELACIONADAS - De acordo com a SC n° 481/2006, da 8ª Região Fiscal, o pagamento sobre o licenciamento, inclusive atualização, não é passível de incidência do imposto de renda na fonte, desde que, o contrato não refira a desenvolvimento, atualizações ou alterações do programa (programação), suporte técnico (assessoria técnica) entre outros serviços correlatos, inclusive treinamentos.
+";NÃO;;;;"INAPLICABILIDADE DA RETENÇÃO - O serviço de disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet não se sujeita à retenção na fonte das contribuições sociais (IN SRF n° 459/2004, artigo 1°).
+
+CONSULTAS RELACIONADAS - De acordo com a SC n° 481/2006 (CSLL e PIS/Cofins), da 8ª Região Fiscal, o pagamento sobre o licenciamento, inclusive atualização, não é passível de incidência da retenção das contribuições sociais, desde que, o contrato não refira a desenvolvimento, atualizações ou alterações do programa (programação), suporte técnico (assessoria técnica) entre outros serviços correlatos, inclusive treinamentos.";NÃO;;;;Para este serviço, não há retenção previdenciária, de acordo com o artigo 113 da IN RFB n° 2.110/2022.
