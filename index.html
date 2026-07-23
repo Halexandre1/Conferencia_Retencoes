@@ -182,22 +182,43 @@
             statusBaseText.textContent = `${baseDeDados.length} serviço(s) carregado(s)`;
         }
 
+        function normalizarTexto(texto = '') {
+            return texto
+                .toString()
+                .normalize('NFD')
+                .replace(/[̀-ͯ]/g, '')
+                .toLowerCase()
+                .trim();
+        }
+
         function renderizarLista(termo = '') {
             resultsTableBody.innerHTML = '';
             clearSearchBtn.classList.toggle('hidden', termo.trim() === '');
 
-            const termoNormalizado = termo.toLowerCase().trim();
+            const termoOriginal = termo.trim();
+            const termoNormalizado = normalizarTexto(termoOriginal);
             const termoNumerico = termoNormalizado.replace(/[^0-9]/g, '').replace(/^0+/, '');
+            const palavrasBusca = termoNormalizado.split(/\s+/).filter(Boolean);
 
             const filtrados = baseDeDados.filter(s => {
-                const matchDescricao = s.descricao.toLowerCase().includes(termoNormalizado);
-                const matchCodigoExato = s.codigo.toLowerCase().includes(termoNormalizado);
+                const descricaoNormalizada = normalizarTexto(s.descricao);
+                const grupoNormalizado = normalizarTexto(s.grupo);
+                const codigoOriginal = (s.codigo || '').toLowerCase();
+                const codigoNumerico = (s.codigo || '').replace(/[^0-9]/g, '').replace(/^0+/, '');
+
+                const matchDescricaoCompleta = descricaoNormalizada.includes(termoNormalizado);
+                const matchGrupo = grupoNormalizado.includes(termoNormalizado);
+                const matchPalavras = palavrasBusca.length > 0 && palavrasBusca.every(palavra =>
+                    descricaoNormalizada.includes(palavra) || grupoNormalizado.includes(palavra)
+                );
+                const matchCodigoExato = codigoOriginal.includes(termoOriginal.toLowerCase());
+
                 let matchCodigoInteligente = false;
                 if (termoNumerico) {
-                    const codigoNumerico = s.codigo.replace(/[^0-9]/g, '').replace(/^0+/, '');
                     matchCodigoInteligente = codigoNumerico === termoNumerico || codigoNumerico.startsWith(termoNumerico);
                 }
-                return matchDescricao || matchCodigoExato || matchCodigoInteligente;
+
+                return matchDescricaoCompleta || matchGrupo || matchPalavras || matchCodigoExato || matchCodigoInteligente;
             });
 
             resultCount.textContent = termoNormalizado
