@@ -27,10 +27,10 @@ html{scroll-padding-top:80px}body{padding-bottom:44px}
 .topo{position:sticky;top:0;z-index:20;background:var(--preto);color:#fff;padding:8px 0;border-bottom:1px solid var(--linha-preta)}.topo .w{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;align-items:center}
 .topo h1{font-size:18px;line-height:1.1;white-space:nowrap}
 .so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.rod{position:fixed;inset:auto 0 0;z-index:15;background:var(--preto);color:#d4d4d8;border-top:1px solid var(--linha-preta);font-size:13px;line-height:20px;padding:6px 0}.rod .w{display:flex;justify-content:space-between;gap:12px;white-space:nowrap}.rod b{color:#fff}.rod span:nth-child(2){color:#fde68a}
+.rod{position:fixed;inset:auto 0 0;z-index:15;background:var(--preto);color:#d4d4d8;border-top:1px solid var(--linha-preta);font-size:13px;line-height:20px;padding:6px 0}.rod .w{display:flex;justify-content:space-between;gap:12px;white-space:nowrap}.rod b{color:#fff}.rod a{color:#fff;text-underline-offset:2px}.rod span:nth-child(2){color:#fde68a}
 .ini{text-align:center;padding:12vh 0;color:var(--mut)}.ini h2{color:var(--ink);font-size:24px;line-height:1.3;margin-bottom:6px}
 @media(max-width:700px){.topo .w{grid-template-columns:1fr}html{scroll-padding-top:110px}.rod{font-size:12px}}
-@media(max-width:480px){.rod span:nth-child(2) i{display:none}}@media(max-width:385px){.rod .w{gap:6px}.rod{font-size:11px}}.rod i{font-style:normal}
+@media(max-width:480px){.rod span:nth-child(2) i{display:none}.rod #versao{display:none}}@media(max-width:385px){.rod .w{gap:6px}.rod{font-size:11px}}.rod i{font-style:normal}
 .marca{display:flex;align-items:center;gap:10px;border:0;background:none;padding:0;color:#fff;cursor:pointer;text-align:left;justify-self:start}.logo{position:relative;flex:none;width:38px;height:38px;border-radius:50%;overflow:hidden;border:1px solid #ffffff55;background:#000;display:grid;place-items:center;font-size:15px}.logo img{position:absolute;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px);object-fit:contain;background:#000}.marca small{display:block;margin:2px 0 0;font-size:12px;font-weight:500;color:#a1a1aa;letter-spacing:.02em}
 .busca{position:relative}
 #q{display:block;width:100%;height:42px;border:0;border-radius:8px;padding:0 14px;font-size:17px;background:#fff;color:#0a0a0a}
@@ -117,11 +117,11 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding-top:14px;font-si
 <details><summary>O que significa a origem da resposta</summary><ul><li><b>Lei ou instrução normativa:</b> o serviço aparece no texto da norma.</li><li><b>Ato ou manual da Receita:</b> há solução de consulta, parecer ou orientação do MAFON sobre o caso.</li><li><b>Fora da lista legal:</b> o serviço não aparece nas listas de retenção.</li><li><b>Interpretação:</b> não há regra clara localizada. Por isso o programa pede confirmação.</li><li><b>Legislação de Goiânia e LC 116:</b> regra do ISS.</li></ul></details>
 <details><summary>Usar meu dados.csv como complemento</summary><p>Aceita o arquivo de 23 colunas separado por ponto e vírgula. O texto aparece dentro de cada tributo e não altera o cálculo. Fica salvo só neste navegador.</p><div class="acoes"><input type="file" id="csv" accept=".csv" aria-label="Escolher dados.csv"><button class="bt" id="limpa" hidden>Remover base</button><span id="csvmsg"></span></div></details>
 <details><summary>Base legal</summary><ul><li>IRRF: <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm">RIR/2018, arts. 714 a 723</a></li><li>Manual da Receita: <a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/irrf/mafon-2025.pdf">MAFON 2025</a></li><li>CSRF: <a href="https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm">Lei 10.833/2003, arts. 30 a 36</a> e <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm">LC 214/2025, art. 509</a></li><li>INSS: <a href="https://www.planalto.gov.br/ccivil_03/leis/l9711.htm">Lei 9.711/1998</a> e <a href="https://www.normaslegais.com.br/legislacao/In-rfb-2110-2022.htm">IN RFB 2.110/2022, arts. 110 a 131</a></li><li>ISS: <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm">LC 116/2003</a> e <a href="https://www.legisweb.com.br/legislacao/?id=436512">Decreto 3.794/2022 de Goiânia, arts. 190 e 242 a 246</a></li></ul><p>Regras conferidas em 07/12/2026. A ligação entre a LC 116 e os tributos federais é uma interpretação, sem tabela oficial.</p></details></footer></main>
-<div class="rod"><div class="w"><b>por HAlexandre © <span id="ano"></span></b><span>Só para tirar dúvidas<i>. Confirme com a contabilidade</i></span><span id="versao"></span></div></div>
+<div class="rod"><div class="w"><b>por HAlexandre © <span id="ano"></span> · <a href="https://www.linkedin.com/in/herbert-lemos/" target="_blank" rel="noopener">LinkedIn</a></b><span>Só para tirar dúvidas<i>. Confirme com a contabilidade</i></span><span id="versao"></span></div></div>
 <script>
 {
 // Ao alterar o programa, atualize a versão aqui
-const VERSAO='1.9.0',DATA_VERSAO='10/12/2026';
+const VERSAO='1.9.1',DATA_VERSAO='10/12/2026';
 // Data da última conferência das regras. Depois de 90 dias o programa avisa.
 const REVISADO='2026-12-07';
 // Subitens conferidos pela contabilidade. Exemplo: '7.10':'Maria, 15/01/2027'
