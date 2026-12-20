@@ -122,7 +122,7 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding-top:14px;font-si
 <script>
 {
 // Ao alterar o programa, atualize a versão aqui
-const VERSAO='1.10.1',DATA_VERSAO='20/12/2026';
+const VERSAO='1.11.0',DATA_VERSAO='20/12/2026';
 // Data da última conferência das regras. Depois de 90 dias o programa avisa.
 const REVISADO='2026-12-07';
 // Subitens conferidos pela contabilidade. Exemplo: '7.10':'Maria, 15/01/2027'
@@ -295,7 +295,7 @@ $('csv').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)ret
 $('limpa').addEventListener('click',()=>{base={};try{localStorage.removeItem('ret-csv')}catch{}$('csvmsg').textContent='Base removida.';$('limpa').hidden=true;render()});
 // Base na planilha do Google: lê a aba Base publicada como CSV, confere cada linha e só então troca
 function csv(t){const L=[];let row=[],c='',q=false;for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=ch}else if(ch==='"')q=true;else if(ch===','){row.push(c);c=''}else if(ch==='\n'||ch==='\r'){if(ch==='\r'&&t[i+1]==='\n')i++;row.push(c);L.push(row);row=[];c=''}else c+=ch}if(c!==''||row.length){row.push(c);L.push(row)}return L}
-const PL={'Subitem':'c','IRRF':'is','IRRF: base legal':'ir','IRRF: alíquota':'al','IRRF: código':'cod','IRRF: natureza Reinf':'cnr','IRRF: condição':'in','IRRF: quem recolhe':'iw','IRRF: origem':'if','CSRF':'cs','CSRF: condição':'cn','CSRF: origem':'cf','INSS':'ns','INSS: base legal':'na','INSS: condição':'nn','INSS: origem':'nf','ISS: retenção na LC 116':'ml','ISS: devido em':'loc','Validado por':'vp','Data da validação':'vd','Conferido no Econet':'ec'},
+const PL={'Subitem':'c','IRRF':'is','IRRF: base legal':'ir','IRRF: alíquota':'al','IRRF: código':'cod','IRRF: natureza Reinf':'cnr','IRRF: condição':'in','IRRF: quem recolhe':'iw','IRRF: origem':'if','CSRF':'cs','CSRF: condição':'cn','CSRF: origem':'cf','INSS':'ns','INSS: base legal':'na','INSS: condição':'nn','INSS: origem':'nf','ISS: retenção na LC 116':'ml','ISS: devido em':'loc','Validado por':'vp','Data da validação':'vd','Conferido no Econet':'ec','Conferido pela contabilidade':'cc','Conferido por':'vp','Data da conferência (automático)':'vd','Data do Econet (automático)':'ed'},
  VAL={is:['Sim','Não','Depende','Outro artigo'],iw:['Tomador','Própria agência','Confirmar','-'],cs:['Sim','Não','Depende'],ns:['Não','Só cessão','Cessão ou empreitada','Varia'],ml:['Sim','Lei municipal'],loc:['Município do prestador','Local da execução','Município do tomador','Local dos bens ou pessoas vigiados']},
  ORI={'Lei ou IN':'L','Receita':'R','Fora da lista':'F','Interpretação':'I'};
 function linhaPl(o){const e=[],v={};for(const k of['is','iw','cs','ns','ml','loc'])if(VAL[k].includes(o[k]))v[k]=o[k];else e.push(k);
@@ -312,7 +312,9 @@ async function lerPlanilha(){if(!/^https:\/\/docs\.google\.com\/spreadsheets\/d\
   const L=csv(t),cab=L.shift().map(h=>PL[h.trim()]);if(!cab.includes('c'))throw Error('cabeçalho');const ruins=[];let ok=0;
   for(const lin of L){const o={};cab.forEach((k,i)=>{if(k)o[k]=String(lin[i]??'').trim()});const d=D.find(x=>x.c===o.c);if(!d||d.is==='Vetado')continue;
    for(const k of Object.values(PL))o[k]??='';const[e,v]=linhaPl(o);if(e.length){ruins.push(d.c);continue}Object.assign(d,v);ok++;
-   const vd=/^\d{2}\/\d{2}\/\d{4}$/.test(o.vd)?o.vd:'';if(o.vp&&vd)VALIDADO[d.c]=o.vp.slice(0,60)+', '+vd;else delete VALIDADO[d.c];if(o.ec)ECONET[d.c]=o.ec.slice(0,80);else delete ECONET[d.c]}
+   const dt=t=>(/^\d{2}\/\d{2}\/\d{4}/.exec(t)||[''])[0],quem=o.vp.split('@')[0].slice(0,60),vd=dt(o.vd);
+   if(o.cc!==''||o.ed!==''){if(o.cc==='Sim'&&quem)VALIDADO[d.c]=quem+(vd?', '+vd:'');else delete VALIDADO[d.c];if(o.ec==='Sim')ECONET[d.c]=dt(o.ed)||'Sim';else delete ECONET[d.c]}
+   else{if(quem&&vd)VALIDADO[d.c]=quem+', '+vd;else delete VALIDADO[d.c];if(o.ec)ECONET[d.c]=o.ec.slice(0,80);else delete ECONET[d.c]}}
   if(!ok)throw Error('vazia');fonteBase='planilha';$('versao').textContent='Versão '+VERSAO+' · base da planilha';
   if(ruins.length){av.hidden=false;av.textContent=`A planilha tem ${ruins.length} linha${ruins.length>1?'s':''} com valor inválido. Nela${ruins.length>1?'s':''}, o site usa a base interna: ${ruins.slice(0,15).join(', ')}${ruins.length>15?'...':''}.`}
   render()}
