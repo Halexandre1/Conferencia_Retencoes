@@ -59,6 +59,8 @@ main{padding-block:24px 40px}
 .emp p{margin:6px 0 0}.emp .av{font-weight:600;color:var(--red)}.emp .ft{font-size:13px;color:var(--mut)}
 #selo{font-size:14px;font-weight:600;white-space:nowrap}#econet{font-size:14px;font-weight:600}#selo.ok,#econet{color:light-dark(#166534,#86efac)}#selo.no{color:var(--red)}
 .ncont{background:var(--ambbg);border-left:4px solid var(--ambln);padding:8px 12px;border-radius:6px;color:var(--ink)}.ncont b{color:var(--amb)}
+.rod .w{overflow:hidden}@media(max-width:900px){.rod span:nth-child(2){display:none}}
+.atb{margin-top:14px;font-size:14px;font-weight:600;color:var(--ok)}
 .avb{background:var(--ambbg);color:var(--amb);border:1px solid var(--ambln);padding:10px 14px;border-radius:8px;margin-top:12px;font-size:14px;font-weight:600}
 .venc{background:#b42318;color:#fff;padding:12px 16px;border-radius:8px;margin-bottom:18px}
 #pergs fieldset{border:0;padding:16px;margin:0 0 14px;background:var(--soft);border-radius:12px}#pergs legend{float:left;width:100%;padding:0;font-weight:700;margin-bottom:10px}#pergs legend small{display:inline;margin-left:6px}#pergs fieldset div{clear:both;display:flex;flex-wrap:wrap;gap:8px}#pergs fieldset{margin-bottom:20px}
@@ -81,7 +83,7 @@ details summary{cursor:pointer;padding:10px 0;font-weight:600;color:var(--blue)}
 @media(max-width:700px){.dois{grid-template-columns:1fr;gap:20px}.dois>:last-child{order:-1}}
 @media(max-width:420px){.form,.op{grid-template-columns:1fr}}
 </style>
-<div class="w"><p class="venc" id="venc" style="margin-top:18px" hidden></p><p class="avb" id="avb" hidden></p><section class="ini" id="ini"><h2>Qual serviço você quer consultar?</h2><p>Digite no topo o subitem da LC 116 ou uma palavra. Tomador em Goiânia.</p></section></div>
+<div class="w"><p class="venc" id="venc" style="margin-top:18px" hidden></p><p class="avb" id="avb" hidden></p><section class="ini" id="ini"><h2>Qual serviço você quer consultar?</h2><p>Digite no topo o subitem da LC 116 ou uma palavra. Tomador em Goiânia.</p><p class="atb" id="atb" hidden></p></section></div>
 <main class="w" id="tela" hidden>
 <div class="sv"><h2 id="tit"></h2><p><span id="grp"></span> <span id="selo"></span> <span id="econet"></span></p><button type="button" class="bt" id="nova">Nova consulta</button></div><div id="pergs"></div>
 <div class="dois"><section aria-label="Dados da nota"><form id="fc" class="cnpj"><label for="cnpj">CNPJ do prestador (opcional)</label><small>A análise funciona sem o CNPJ. Com ele, o regime e o município do prestador são preenchidos sozinhos.</small><div><input id="cnpj" autocomplete="off" maxlength="18" placeholder="00.000.000/0000-00"><button class="bt">Consultar</button></div><section id="cmsg" role="status"></section></form>
@@ -123,7 +125,7 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding-top:14px;font-si
 <script>
 {
 // Ao alterar o programa, atualize a versão aqui
-const VERSAO='1.12.0',DATA_VERSAO='20/12/2026';
+const VERSAO='1.12.1',DATA_VERSAO='20/12/2026';
 // Data da última conferência das regras. Depois de 90 dias o programa avisa.
 const REVISADO='2026-12-07';
 // Subitens conferidos pela contabilidade. Exemplo: '7.10':'Maria, 15/01/2027'
@@ -296,7 +298,7 @@ $('csv').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)ret
 $('limpa').addEventListener('click',()=>{base={};try{localStorage.removeItem('ret-csv')}catch{}$('csvmsg').textContent='Base removida.';$('limpa').hidden=true;render()});
 // Base na planilha do Google: lê a aba Base publicada como CSV, confere cada linha e só então troca
 function csv(t){const L=[];let row=[],c='',q=false;for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=ch}else if(ch==='"')q=true;else if(ch===','){row.push(c);c=''}else if(ch==='\n'||ch==='\r'){if(ch==='\r'&&t[i+1]==='\n')i++;row.push(c);L.push(row);row=[];c=''}else c+=ch}if(c!==''||row.length){row.push(c);L.push(row)}return L}
-const PL={'Subitem':'c','IRRF':'is','IRRF: base legal':'ir','IRRF: alíquota':'al','IRRF: código':'cod','IRRF: natureza Reinf':'cnr','IRRF: condição':'in','IRRF: quem recolhe':'iw','IRRF: origem':'if','CSRF':'cs','CSRF: condição':'cn','CSRF: origem':'cf','INSS':'ns','INSS: base legal':'na','INSS: condição':'nn','INSS: origem':'nf','ISS: retenção na LC 116':'ml','ISS: devido em':'loc','Validado por':'vp','Data da validação':'vd','Conferido no Econet':'ec','Conferido pela contabilidade':'cc','Conferido por':'vp','Data da conferência (automático)':'vd','Data do Econet (automático)':'ed','Nota da contabilidade: IRRF':'n_irrf','Nota da contabilidade: CSRF':'n_csrf','Nota da contabilidade: INSS':'n_inss','Nota da contabilidade: ISS':'n_iss'},
+const PL={'Subitem':'c','IRRF':'is','IRRF: base legal':'ir','IRRF: alíquota':'al','IRRF: código':'cod','IRRF: natureza Reinf':'cnr','IRRF: condição':'in','IRRF: quem recolhe':'iw','IRRF: origem':'if','CSRF':'cs','CSRF: condição':'cn','CSRF: origem':'cf','INSS':'ns','INSS: base legal':'na','INSS: condição':'nn','INSS: origem':'nf','ISS: retenção na LC 116':'ml','ISS: devido em':'loc','Validado por':'vp','Data da validação':'vd','Conferido no Econet':'ec','Conferido pela contabilidade':'cc','Conferido por':'vp','Data da conferência (automático)':'vd','Data do Econet (automático)':'ed','Nota da contabilidade: IRRF':'n_irrf','Nota da contabilidade: CSRF':'n_csrf','Nota da contabilidade: INSS':'n_inss','Nota da contabilidade: ISS':'n_iss','Alterado em (automático)':'ae'},
  VAL={is:['Sim','Não','Depende','Outro artigo'],iw:['Tomador','Própria agência','Confirmar','-'],cs:['Sim','Não','Depende'],ns:['Não','Só cessão','Cessão ou empreitada','Varia'],ml:['Sim','Lei municipal'],loc:['Município do prestador','Local da execução','Município do tomador','Local dos bens ou pessoas vigiados']},
  ORI={'Lei ou IN':'L','Receita':'R','Fora da lista':'F','Interpretação':'I'};
 function linhaPl(o){const e=[],v={};for(const k of['is','iw','cs','ns','ml','loc'])if(VAL[k].includes(o[k]))v[k]=o[k];else e.push(k);
@@ -310,13 +312,13 @@ function linhaPl(o){const e=[],v={};for(const k of['is','iw','cs','ns','ml','loc
 let fonteBase='interna';const NOTAS={};
 async function lerPlanilha(){if(!/^https:\/\/docs\.google\.com\/spreadsheets\/d\/e\/[\w-]+\/pub\?[\w=&.-]*output=csv/.test(PLANILHA))return;
  const av=$('avb');try{const rr=await fetch(PLANILHA,{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!rr.ok)throw Error(rr.status);const t=await rr.text();if(t.length>2e6)throw Error('grande');
-  const L=csv(t),cab=L.shift().map(h=>PL[h.trim()]);if(!cab.includes('c'))throw Error('cabeçalho');const ruins=[];let ok=0;
+  const L=csv(t),cab=L.shift().map(h=>PL[h.trim()]);if(!cab.includes('c'))throw Error('cabeçalho');const ruins=[];let ok=0,ult='';
   for(const lin of L){const o={};cab.forEach((k,i)=>{if(k)o[k]=String(lin[i]??'').trim()});const d=D.find(x=>x.c===o.c);if(!d||d.is==='Vetado')continue;
-   for(const k of Object.values(PL))o[k]??='';NOTAS[d.c]=Object.fromEntries(['irrf','csrf','inss','iss'].map(t=>[t,o['n_'+t].slice(0,600)]).filter(v=>v[1]));const[e,v]=linhaPl(o);if(e.length){ruins.push(d.c);continue}Object.assign(d,v);ok++;
+   for(const k of Object.values(PL))o[k]??='';{const m=/^(\d{2})\/(\d{2})\/(\d{4}) (\d{2}):(\d{2})/.exec(o.ae);if(m){const k=m[3]+m[2]+m[1]+m[4]+m[5];if(k>ult)ult=k}}NOTAS[d.c]=Object.fromEntries(['irrf','csrf','inss','iss'].map(t=>[t,o['n_'+t].slice(0,600)]).filter(v=>v[1]));const[e,v]=linhaPl(o);if(e.length){ruins.push(d.c);continue}Object.assign(d,v);ok++;
    const dt=t=>(/^\d{2}\/\d{2}\/\d{4}/.exec(t)||[''])[0],quem=o.vp.split('@')[0].slice(0,60),vd=dt(o.vd);
    if(o.cc!==''||o.ed!==''){if(o.cc==='Sim'&&quem)VALIDADO[d.c]=quem+(vd?', '+vd:'');else delete VALIDADO[d.c];if(o.ec==='Sim')ECONET[d.c]=dt(o.ed)||'Sim';else delete ECONET[d.c]}
    else{if(quem&&vd)VALIDADO[d.c]=quem+', '+vd;else delete VALIDADO[d.c];if(o.ec)ECONET[d.c]=o.ec.slice(0,80);else delete ECONET[d.c]}}
-  if(!ok)throw Error('vazia');fonteBase='planilha';$('versao').textContent='Versão '+VERSAO+' · base da planilha';
+  if(!ok)throw Error('vazia');fonteBase='planilha';const qd=ult?`${ult.slice(6,8)}/${ult.slice(4,6)}/${ult.slice(0,4)} às ${ult.slice(8,10)}:${ult.slice(10,12)}`:'';$('versao').textContent='Versão '+VERSAO+' · '+(qd?'base de '+qd.replace(' às',''):'base da planilha');if(qd){$('atb').hidden=false;$('atb').textContent='Base atualizada em '+qd}
   if(ruins.length){av.hidden=false;av.textContent=`A planilha tem ${ruins.length} linha${ruins.length>1?'s':''} com valor inválido. Nela${ruins.length>1?'s':''}, o site usa a base interna: ${ruins.slice(0,15).join(', ')}${ruins.length>15?'...':''}.`}
   render()}
  catch{av.hidden=false;av.textContent='Não foi possível ler a planilha da base agora. O site está usando a base interna de '+DATA_VERSAO+'.'}}
