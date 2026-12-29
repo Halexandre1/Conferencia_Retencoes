@@ -82,9 +82,10 @@ details summary{cursor:pointer;padding:10px 0;font-weight:600;color:var(--blue)}
 @media(max-width:700px){.dois{grid-template-columns:1fr;gap:20px}.dois>:last-child{order:-1}}
 @media(max-width:420px){.form,.op{grid-template-columns:1fr}}
 </style>
-<div class="w"><p class="venc" id="venc" style="margin-top:18px" hidden></p><p class="avb" id="avb" hidden></p><section class="ini" id="ini"><h2>Qual serviço você quer consultar?</h2><p>Digite no topo o subitem da LC 116 ou uma palavra. Tomador em Goiânia.</p><p class="atb" id="atb" hidden></p>
+<div class="w"><p class="venc" id="venc" style="margin-top:18px" hidden></p><p class="avb" id="avb" hidden></p><section class="ini" id="ini"><div id="inicont"><h2>Qual serviço você quer consultar?</h2><p>Digite no topo o subitem da LC 116 ou uma palavra. Tomador em Goiânia.</p><p><button type="button" class="bt gbt" id="gabre">Consulta guiada, passo a passo</button></p><p class="atb" id="atb" hidden></p>
 <div class="atalhos" id="atalhos" hidden></div>
-<details class="cola" id="cola"><summary>Não sabe o subitem? Cole a descrição do serviço da nota</summary><label class="so" for="desc">Descrição do serviço</label><textarea id="desc" rows="3" maxlength="600" placeholder="Ex.: manutenção preventiva mensal dos aparelhos de ar-condicionado"></textarea><div id="sugd" aria-live="polite"></div><p class="ft">Sugestão por palavras parecidas com a lista da LC 116. Confira o subitem escrito na nota.</p></details></section></div>
+<details class="cola" id="cola"><summary>Não sabe o subitem? Cole a descrição do serviço da nota</summary><label class="so" for="desc">Descrição do serviço</label><textarea id="desc" rows="3" maxlength="600" placeholder="Ex.: manutenção preventiva mensal dos aparelhos de ar-condicionado"></textarea><div id="sugd" aria-live="polite"></div><p class="ft">Sugestão por palavras parecidas com a lista da LC 116. Confira o subitem escrito na nota.</p></details></div>
+<div class="guia" id="guia" hidden aria-live="polite"></div></section></div>
 <main class="w" id="tela" hidden>
 <div class="sv" id="sv"><div class="svt"><h2 id="tit"></h2><button type="button" class="fav" id="fav" aria-pressed="false" title="Guardar nos favoritos deste navegador">☆ Favorito</button></div><div class="mini" id="mini" aria-hidden="true"></div></div><p class="sel"><span id="grp"></span> <span id="selo"></span> <span id="econet"></span></p>
 <section aria-label="Resultado" aria-live="polite"><div class="res" id="nota"></div></section>
@@ -138,6 +139,13 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding-top:14px;font-si
 .cards{gap:12px;margin-top:18px}.card>div{padding:10px 14px;gap:8px}.card .mais summary{padding:2px 0;font-size:14px}.card .mais>div{display:grid;gap:8px;margin-top:6px}.card .fonte{font-size:13px}
 .ini{padding:7vh 0 4vh}.atalhos{max-width:720px;margin:18px auto 0;text-align:left}.atalhos p{font-size:13px;font-weight:700;color:var(--mut);margin-top:10px}
 .dnf{margin-top:14px}.dnf label{display:block;font-weight:700;font-size:15px}.dnf .opc{font-weight:400;color:var(--mut)}.dnf .aj{font-size:13px;color:var(--mut);margin:2px 0 6px}.dnf textarea{display:block;width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:10px;font:inherit;font-size:15px;resize:vertical}#dnfm p{margin-top:8px;font-size:14px;font-weight:600;border-radius:10px;padding:8px 12px}#dnfm .ok{background:var(--okbg);color:var(--ok)}#dnfm .ruim{background:var(--ambbg);border:1px solid var(--ambln);color:var(--amb)}#dnfm .neu{color:var(--mut);font-weight:500;padding:0}#dnfm small{font-weight:500}
+.gbt{margin-top:14px;height:46px;padding:0 20px;font-size:16px}
+.guia{max-width:640px;margin:0 auto;text-align:left;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.guia .gp{font-size:13px;color:var(--mut);font-weight:700}.guia h3{font-size:19px;margin:4px 0 4px}.guia .aj{font-size:14px;color:var(--mut);margin:0 0 12px}
+.guia input,.guia textarea{display:block;width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:10px 12px;font:inherit;font-size:16px}
+.guia .op2{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.guia .op2 .bt{min-height:44px}.guia .bt[aria-pressed=true]{outline:2px solid var(--ink)}
+.guia .nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:18px}.guia .nav .bt{min-height:42px}.guia .pri{background:var(--ink);color:var(--bg);font-weight:700}
+.guia .res2{margin-top:10px;font-size:14px}.guia .res2 .chip{margin-top:6px}.guia .msg2{margin-top:8px;font-size:14px;font-weight:600}
 .cola{max-width:720px;margin:18px auto 0;text-align:left;border:1px solid var(--line);border-radius:12px;padding:4px 14px 12px}.cola summary{color:var(--ink)}.cola textarea{display:block;width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:10px;font:inherit;font-size:15px;resize:vertical}.cola .ft{font-size:13px;margin-top:8px}#sugd{margin-top:6px}
 </style>
 <section class="cards" id="cards" aria-label="Detalhes por tributo"></section>
@@ -152,7 +160,7 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding-top:14px;font-si
 <script>
 {
 // Ao alterar o programa, atualize a versão aqui
-const VERSAO='2.3.1',DATA_VERSAO='22/12/2026';
+const VERSAO='2.4.0',DATA_VERSAO='22/12/2026';
 // Data da última conferência das regras. Depois de 90 dias o programa avisa.
 const REVISADO='2026-12-20',REGRAS_ATE=2027;
 // Subitens conferidos pela contabilidade. Exemplo: '7.10':'Maria, 15/01/2027'
@@ -285,7 +293,7 @@ function lista(){hits=buscar($('q').value);pos=-1;$('lista').innerHTML=hits.map(
 function escolher(c){limpar();cod=c;recente(c);$('modo').value='?';$('q').blur();render();$('ini').hidden=true;$('tela').hidden=false;scrollTo(0,0)}
 // Limpa o prestador (CNPJ e o que veio dele) e as respostas: cada subitem buscado é uma consulta nova
 function limpar(){ped++;emp='';auto={};cnp=[];history.replaceState(null,'',location.pathname+location.search);a4cn=false;resp={};qs={};for(const i of['reg','prest','modo','onde','ainss','anexo'])if($(i))$(i).selectedIndex=0;for(const i of['cnpj','aiss','q','dnf'])$(i).value='';$('dnfm').innerHTML='';$('cmsg').textContent='';$('cmsg').className='';fecha()}
-function inicio(){limpar();render();$('tela').hidden=true;$('ini').hidden=false;atalhos();scrollTo(0,0);$('q').focus()}
+function inicio(){limpar();gfecha();render();$('tela').hidden=true;$('ini').hidden=false;atalhos();scrollTo(0,0);$('q').focus()}
 
 // 2.1.0: favoritos, últimas consultas, link da consulta, sugestões pelo CNAE e pela descrição
 const lsl=k=>{try{const v=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(v)?v.filter(c=>D.some(d=>d.c===c)):[]}catch{return[]}},lss=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
@@ -338,6 +346,45 @@ $('dnf').addEventListener('input',descConf);
 $('desc').addEventListener('input',()=>{const v=$('desc').value;const h=v.trim().length<4?[]:rank(v).slice(0,5);$('sugd').innerHTML=v.trim().length<4?'':h.length?'<p class="ft">Subitens mais parecidos:</p>'+h.map(d=>chip(d.c)).join(''):'<p class="ft">Nada parecido. Tente outras palavras ou o número do subitem.</p>'});
 for(const el of['atalhos','sugd','conf','cmsg','dnfm'])$(el).addEventListener('click',e=>{const b=e.target.closest('.chip[data-c]');if(!b)return;const keep=el==='conf'||el==='cmsg'||el==='dnfm';if(keep){cod=b.dataset.c;resp={};qs={};recente(cod);render();scrollTo(0,0)}else escolher(b.dataset.c)});
 {const alt=()=>document.documentElement.style.setProperty('--th',document.querySelector('.topo').offsetHeight+'px');let pend=false;const rola=()=>{pend=false;const sv=$('sv');if($('tela').hidden)return;const fb=sv.getBoundingClientRect().bottom;sv.classList.toggle('fix',scrollY>4);sv.classList.toggle('com-mini',$('nota').getBoundingClientRect().bottom<fb+4)};alt();addEventListener('resize',()=>{alt();rola()});addEventListener('scroll',()=>{if(!pend){pend=true;requestAnimationFrame(rola)}},{passive:true})}
+
+// Consulta guiada (opcional): CNPJ, descrição, subitem, quem paga, onde foi feito, substituto do ISS. Só o subitem é obrigatório
+const G={p:0,desc:'',cod:'',emp:''};
+const GP=[
+ {id:'cnpj',t:'Você tem o CNPJ do prestador?',a:'Com ele, o site já traz Simples, MEI, município e atividades. Se não tiver, é só pular.',
+  h:()=>`<input id="gcnpj" inputmode="numeric" maxlength="18" placeholder="00.000.000/0000-00" value="${esc($('cnpj').value)}"><div class="op2"><button type="button" class="bt" id="gcons">Consultar</button></div><div class="msg2" id="gmsg">${G.emp}</div>`},
+ {t:'Quem paga a nota?',a:'É o tomador do serviço.',sel:'tom'},
+ {t:'O tomador está na lista de substitutos do ISS?',a:'Administradora de shopping, condomínio, construtora, incorporadora, banco, hospital e outros. Lista completa no fim da página.',sel:'anexo'},
+ {t:'Onde o serviço foi executado?',a:'Define onde o ISS é devido.',sel:'onde'},
+ {id:'desc',t:'Tem a descrição do serviço da nota?',a:'Cole o texto da nota. O site sugere os subitens parecidos e confere com o subitem depois. Se não tiver, pule.',
+  h:()=>`<textarea id="gdesc" rows="3" maxlength="600" placeholder="Ex.: serviço de portaria e recepção, dezembro/2026">${esc(G.desc)}</textarea><div class="res2" id="gsug"></div>`},
+ {id:'cod',t:'Qual subitem está na nota?',a:'Digite o número (ex.: 7.10 ou 1401) ou toque numa sugestão.',obr:1,
+  h:()=>`<input id="gcod" placeholder="Ex.: 7.10" value="${esc(G.cod)}"><div class="msg2" id="gcodm"></div><div class="res2" id="gsug3"></div>`}];
+const gsug=()=>{const out=[],add=c=>{if(c&&!out.includes(c)&&D.some(d=>d.c===c&&d.is!=='Vetado'))out.push(c)};if(G.desc.trim().length>=4)rank(G.desc).slice(0,4).forEach(d=>add(d.c));porCnae(cnp).sug.slice(0,4).forEach(add);return out.slice(0,6)};
+const gcodigo=v=>{v=v.trim().replace(',','.');if(/^\d{3,4}$/.test(v))v=v.slice(0,-2)+'.'+v.slice(-2);v=v.replace(/^0+(\d)/,'$1').replace(/\.0(\d)$/,'.0$1');return D.some(d=>d.c===v&&d.is!=='Vetado')?v:''};
+function gtela(){const p=GP[G.p],el=$('guia');
+ let corpo=p.h?p.h():`<div class="op2">${[...$(p.sel).options].map(o=>`<button type="button" class="bt" data-gs="${o.value}" aria-pressed="${$(p.sel).value===o.value}">${esc(o.textContent)}</button>`).join('')}</div>`;
+ el.innerHTML=`<p class="gp">Passo ${G.p+1} de ${GP.length}</p><h3>${p.t}</h3><p class="aj">${p.a}</p>${corpo}<div class="nav"><span><button type="button" class="bt" id="gvolta">${G.p?'Voltar':'Cancelar'}</button></span><span>${p.obr?'':`<button type="button" class="bt" id="gpula">Pular</button> `}<button type="button" class="bt pri" id="gsegue">${G.p===GP.length-1?'Ver resultado':'Continuar'}</button></span></div>`;
+ if(p.id==='desc')gdescUp();if(p.id==='cod'){$('gsug3').innerHTML=(gsug().length?'<p class="ft">Sugestões pela descrição e pelas atividades:</p>':'')+gsug().map(c=>chip(c,c===G.cod)).join('')}
+ const f=el.querySelector('input,textarea');if(f)f.focus()}
+function gdescUp(){const s=gsug();$('gsug').innerHTML=G.desc.trim().length<4?'':s.length?'<p class="ft">Subitens mais parecidos (você escolhe no próximo passo):</p>'+s.map(c=>chip(c)).join(''):'<p class="ft">Nada parecido. Tudo bem, você escolhe no próximo passo.</p>'}
+function gabrir(){limpar();Object.assign(G,{p:0,desc:'',cod:'',emp:''});$('inicont').hidden=true;$('guia').hidden=false;gtela()}
+function gfecha(){$('guia').hidden=true;$('inicont').hidden=false}
+function gfim(){cod=G.cod;recente(cod);$('dnf').value=G.desc;$('modo').value='?';resp={};qs={};render();gfecha();$('ini').hidden=true;$('tela').hidden=false;scrollTo(0,0)}
+function gsegue(pula){const p=GP[G.p];
+ if(p.id==='desc'&&!pula)G.desc=$('gdesc').value;
+ if(p.id==='cod'){const c=gcodigo($('gcod').value);if(!c){$('gcodm').textContent='Subitem não encontrado. Confira o número na nota.';return}G.cod=c}
+ if(G.p===GP.length-1)return gfim();G.p++;gtela()}
+$('gabre').addEventListener('click',gabrir);
+$('guia').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id==='gvolta'){if(GP[G.p].id==='desc')G.desc=$('gdesc').value;if(G.p)G.p--,gtela();else gfecha();return}
+ if(b.id==='gpula')return gsegue(true);if(b.id==='gsegue')return gsegue(false);
+ if(b.dataset.gs!==undefined){$(GP[G.p].sel).value=b.dataset.gs;return gsegue(false)}
+ if(b.dataset.c){if(GP[G.p].id==='cod'){$('gcod').value=b.dataset.c;G.cod=b.dataset.c;return gsegue(false)}return}
+ if(b.id==='gcons'){const v=$('gcnpj').value;$('cnpj').value=v;$('gmsg').textContent='Consultando...';$('fc').requestSubmit();
+  for(let i=0;i<60&&/Consultando/.test($('cmsg').textContent);i++)await new Promise(r=>setTimeout(r,250));
+  const m=$('cmsg'),nome=m.querySelector('.emp h3');G.emp=nome?esc(nome.textContent)+' · '+esc($('reg').selectedOptions[0].textContent)+' · prestador de '+esc($('prest').selectedOptions[0].textContent):esc(m.textContent);$('gmsg').innerHTML=G.emp+(nome?'<br><span class="ft">Toque em Continuar.</span>':'')}});
+$('guia').addEventListener('input',e=>{if(e.target.id==='gdesc'){G.desc=e.target.value;gdescUp()}if(e.target.id==='gcod')$('gcodm').textContent='';if(e.target.id==='gcnpj')e.target.value=e.target.value.replace(/[^\dA-Za-z./-]/g,'')});
+$('guia').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();if(e.target.id==='gcnpj')$('gcons').click();else gsegue(false)}if(e.key==='Escape')gfecha()});
 $('inicio').addEventListener('click',inicio);$('nova').addEventListener('click',inicio);
 $('q').addEventListener('input',lista);$('q').addEventListener('focus',lista);
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const h=hits[pos<0?0:pos];if(h&&$('q').value.trim()||pos>=0)h&&escolher(h.c)}else if(e.key==='Escape')fecha();else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();pos=Math.max(0,Math.min(hits.length-1,pos+(e.key==='ArrowDown'?1:-1)));[...$('lista').querySelectorAll('button')].forEach((b,i)=>{b.classList.toggle('on',i===pos);if(i===pos)b.scrollIntoView({block:'nearest'})})}});
